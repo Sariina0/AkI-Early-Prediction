@@ -1,0 +1,9 @@
+.venv
+venv
+pycache
+*.pyc
+.git
+.gitignore
+.next
+node_modules
+npm-debug.log

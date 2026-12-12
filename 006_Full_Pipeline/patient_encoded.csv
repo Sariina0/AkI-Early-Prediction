@@ -1,0 +1,1501 @@
+patient_id,hour_relative_to_ICU,age,sex,urine_output_ml_per_hour,iv_fluids_ml_per_hour,MAP_mmHg,medications,diabetes,hypertension,heart_failure,chronic_kidney_disease,liver_disease,AKI_within_48h,final_outcome,dialysis_needed,dialysis_count,ICU_length_of_stay_days,baseline_creatinine_mg_dL,outcome_Chronic dialysis,outcome_Death,outcome_Discharged healthy
+P0001,1,66.0,0,86.7,321.5,82.7,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,0,0,4,0.89,False,False,True
+P0002,1,87.0,0,61.8,184.9,64.2,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,3,2.09,False,False,True
+P0003,1,67.0,0,82.6,61.8,63.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,0.81,False,False,True
+P0004,1,51.0,0,33.4,166.8,83.9,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,10,1.03,False,False,True
+P0005,1,67.0,1,136.9,250.0,79.6,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,13,1.39,False,False,True
+P0006,1,67.0,1,83.3,243.6,69.0,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,3,0.77,False,False,True
+P0007,1,69.0,0,94.6,276.3,81.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.54,False,False,True
+P0008,1,66.0,0,129.9,300.5,78.1,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,14,1.02,False,False,True
+P0009,1,60.0,1,22.5,66.6,69.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.62,False,False,True
+P0010,1,67.0,0,129.9,338.3,76.9,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,6,0.89,False,False,True
+P0011,1,72.0,0,97.4,307.6,90.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,0.77,False,False,True
+P0012,1,74.0,1,68.1,155.9,69.2,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,1,2,10,0.63,False,False,True
+P0013,1,71.0,0,90.7,307.1,80.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.73,False,False,True
+P0014,1,58.0,0,78.2,212.5,69.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,1.29,False,False,True
+P0015,1,81.0,1,103.7,68.1,68.7,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,11,1.34,False,False,True
+P0016,1,64.0,1,24.6,278.4,63.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,2,1.0,False,False,True
+P0017,1,58.0,0,92.8,175.7,86.9,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,13,0.54,True,False,False
+P0018,1,62.0,1,101.8,262.8,71.1,Vancomycin; Furosemide,1,0,0,0,0,1,Discharged healthy,1,2,13,0.61,False,False,True
+P0019,1,76.0,1,74.2,291.7,75.6,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,1,3,7,0.91,False,False,True
+P0020,1,61.0,1,82.6,177.9,71.7,Routine ICU medications,0,1,0,1,1,0,Death,0,0,6,1.4,False,True,False
+P0021,1,32.0,0,60.0,221.3,79.7,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,12,2.5,False,False,True
+P0022,1,77.0,1,77.3,175.9,69.1,Routine ICU medications,1,1,1,0,0,1,Discharged healthy,0,0,13,1.41,False,False,True
+P0023,1,66.0,1,62.5,361.8,61.0,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,12,1.68,False,False,True
+P0024,1,81.0,0,98.9,167.2,78.1,Routine ICU medications,0,0,0,0,1,0,Death,0,0,10,1.6,False,True,False
+P0025,1,35.0,1,67.9,158.5,93.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.33,False,False,True
+P0026,1,59.0,0,62.4,204.7,96.4,Vancomycin; Furosemide,1,1,1,1,0,1,Chronic dialysis,0,0,11,2.25,True,False,False
+P0027,1,90.0,0,86.9,204.9,89.0,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,7,0.96,False,False,True
+P0028,1,18.0,0,90.7,364.0,82.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.44,False,False,True
+P0029,1,60.0,0,98.1,300.0,92.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.83,False,False,True
+P0030,1,66.0,1,81.6,165.3,70.2,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,8,1.08,False,False,True
+P0031,1,40.0,1,126.1,141.1,74.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,1.34,False,False,True
+P0032,1,49.0,1,90.4,136.5,82.9,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,9,1.44,False,False,True
+P0033,1,65.0,0,119.1,49.4,92.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,14,0.54,False,False,True
+P0034,1,41.0,0,94.1,213.5,71.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,1.17,False,False,True
+P0035,1,34.0,1,69.2,270.5,65.9,Routine ICU medications,1,1,0,1,0,1,Chronic dialysis,1,1,12,1.32,True,False,False
+P0036,1,56.0,0,100.5,70.6,67.4,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,5,0.87,False,False,True
+P0037,1,42.0,0,101.1,279.6,62.8,Vancomycin; Furosemide,1,1,1,0,0,0,Death,0,0,9,0.52,False,True,False
+P0038,1,78.0,1,77.0,262.3,84.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.1,False,False,True
+P0039,1,49.0,0,68.9,269.2,69.9,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,10,2.31,False,False,True
+P0040,1,79.0,1,128.0,185.2,94.2,Routine ICU medications,0,0,0,0,0,0,Death,0,0,12,0.96,False,True,False
+P0041,1,62.0,0,87.9,136.0,73.6,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,9,0.67,False,False,True
+P0042,1,61.0,1,60.9,250.0,56.4,Routine ICU medications,0,0,1,0,1,0,Discharged healthy,0,0,3,0.85,False,False,True
+P0043,1,67.0,1,85.5,0.0,90.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,2,0.5,False,False,True
+P0044,1,45.0,1,65.9,235.3,75.6,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,0.99,False,False,True
+P0045,1,60.0,1,97.6,91.3,95.8,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,13,1.19,False,False,True
+P0046,1,72.0,0,68.9,172.4,75.8,Unknown,0,1,0,0,0,0,Discharged healthy,0,0,10,0.92,False,False,True
+P0047,1,32.0,0,72.8,161.5,79.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,0.77,False,False,True
+P0048,1,63.0,0,68.1,329.8,73.2,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,2,1.93,False,False,True
+P0049,1,47.0,0,136.5,203.0,99.2,Routine ICU medications,0,1,0,0,0,0,Death,0,0,5,0.97,False,True,False
+P0050,1,75.0,1,46.9,254.5,68.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.84,False,False,True
+P0051,1,61.0,1,123.2,323.1,65.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,0.77,False,False,True
+P0052,1,72.0,0,78.6,8.1,75.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,0.75,False,False,True
+P0053,1,52.0,1,80.3,155.5,80.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.14,False,False,True
+P0054,1,90.0,1,100.0,221.8,79.7,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,13,0.86,False,False,True
+P0055,1,53.0,1,93.5,185.6,64.7,Vancomycin; Furosemide,0,1,0,0,0,1,Discharged healthy,0,0,7,1.27,False,False,True
+P0056,1,46.0,0,100.3,119.1,63.2,Vancomycin; Furosemide,0,1,1,0,0,0,Discharged healthy,0,0,3,0.91,False,False,True
+P0057,1,67.0,0,51.4,99.0,85.8,Routine ICU medications,0,1,1,0,0,1,Chronic dialysis,0,0,3,1.19,True,False,False
+P0058,1,29.0,1,43.5,188.1,67.7,Routine ICU medications,1,0,0,1,0,0,Chronic dialysis,0,0,2,1.39,True,False,False
+P0059,1,78.0,1,76.9,161.6,78.5,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,11,0.61,False,False,True
+P0060,1,74.0,0,59.9,179.5,94.1,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,3,7,1.12,False,False,True
+P0061,1,48.0,0,71.0,213.8,77.7,Routine ICU medications,0,1,1,1,0,0,Death,0,0,10,1.57,False,True,False
+P0062,1,54.0,0,128.0,290.8,90.1,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,5,1.1,True,False,False
+P0063,1,75.0,1,73.4,190.7,87.5,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,0,0,8,0.57,False,False,True
+P0064,1,78.0,0,73.5,224.5,67.3,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,2,1.27,False,False,True
+P0065,1,62.0,0,74.6,202.0,65.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,0.5,False,False,True
+P0066,1,55.0,1,104.2,223.8,92.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,1.04,False,False,True
+P0067,1,39.0,0,71.5,221.7,79.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.86,False,False,True
+P0068,1,59.0,1,68.1,254.3,89.7,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,0.88,False,False,True
+P0069,1,54.0,0,59.2,109.3,84.7,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,14,0.95,False,False,True
+P0070,1,60.0,1,76.8,250.5,92.7,Routine ICU medications,0,0,0,1,1,0,Discharged healthy,0,0,8,0.98,False,False,True
+P0071,1,66.0,1,95.3,165.1,69.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.92,False,False,True
+P0072,1,44.0,0,81.7,157.5,87.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,13,0.78,False,False,True
+P0073,1,52.0,1,111.5,211.7,66.9,Vancomycin; Furosemide,0,1,0,1,0,1,Discharged healthy,0,0,10,1.89,False,False,True
+P0074,1,75.0,0,73.0,185.2,72.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,2,0.52,False,False,True
+P0075,1,60.0,0,136.0,101.2,82.3,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,0.51,False,False,True
+P0076,1,78.0,0,54.8,340.4,77.5,Vancomycin; Furosemide,0,1,0,0,0,1,Discharged healthy,1,4,11,0.81,False,False,True
+P0077,1,56.0,1,57.5,295.3,64.4,Unknown,0,0,0,0,0,1,Death,0,0,14,1.21,False,True,False
+P0078,1,32.0,0,141.1,421.4,94.3,Vancomycin; Furosemide,0,0,0,0,0,0,Death,0,0,2,1.08,False,True,False
+P0079,1,62.0,0,57.3,307.9,80.6,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,5,0.75,False,False,True
+P0080,1,54.0,1,76.2,302.4,76.7,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,12,2.13,False,False,True
+P0081,1,62.0,1,100.1,0.0,75.6,Vancomycin; Furosemide,1,1,0,0,1,1,Discharged healthy,0,0,8,1.24,False,False,True
+P0082,1,77.0,0,89.0,0.0,74.8,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,7,0.6,False,False,True
+P0083,1,73.0,1,46.8,91.6,83.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.96,False,False,True
+P0084,1,35.0,1,123.9,162.9,74.3,Routine ICU medications,0,1,1,1,1,0,Death,0,0,11,1.4,False,True,False
+P0085,1,49.0,1,52.0,192.7,77.3,Vancomycin; Furosemide,0,0,1,0,0,0,Discharged healthy,0,0,13,0.96,False,False,True
+P0086,1,46.0,1,49.4,336.0,79.5,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,4,1.42,False,False,True
+P0087,1,45.0,1,49.6,173.7,99.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.5,False,False,True
+P0088,1,73.0,0,63.1,132.7,73.9,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,2,2.51,False,False,True
+P0089,1,87.0,1,110.7,71.8,69.8,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,10,0.78,False,False,True
+P0090,1,70.0,1,106.2,189.6,72.8,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,6,1.79,False,False,True
+P0091,1,72.0,0,112.6,303.2,59.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.36,False,False,True
+P0092,1,65.0,0,54.9,149.1,80.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0093,1,60.0,1,81.3,151.8,76.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.38,False,False,True
+P0094,1,46.0,1,123.2,255.4,79.4,Routine ICU medications,1,0,1,1,0,0,Discharged healthy,0,0,8,1.41,False,False,True
+P0095,1,49.0,0,72.8,299.7,66.0,Unknown,1,1,0,1,0,1,Discharged healthy,0,0,8,1.63,False,False,True
+P0096,1,75.0,1,104.9,98.0,72.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.6,False,False,True
+P0097,1,68.0,1,88.6,312.6,81.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,0.5,False,False,True
+P0098,1,57.0,0,64.6,78.8,57.8,Routine ICU medications,0,1,0,0,0,0,Death,0,0,9,1.29,False,True,False
+P0099,1,60.0,1,92.3,167.7,76.7,Routine ICU medications,1,1,0,0,1,0,Death,0,0,9,1.24,False,True,False
+P0100,1,64.0,1,74.1,237.1,76.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.4,False,False,True
+P0101,1,90.0,1,57.8,136.8,73.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,0.7,False,False,True
+P0102,1,55.0,0,36.4,174.2,75.7,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,4,0.73,False,False,True
+P0103,1,74.0,0,108.9,239.6,89.1,Routine ICU medications,0,0,0,0,0,0,Death,0,0,9,0.96,False,True,False
+P0104,1,90.0,0,49.9,178.3,68.9,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,6,1.61,False,False,True
+P0105,1,70.0,0,113.3,199.8,82.0,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,7,1.52,False,False,True
+P0106,1,70.0,1,58.1,42.7,71.8,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,4,0.6,True,False,False
+P0107,1,81.0,1,40.4,119.6,65.6,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,0.57,False,False,True
+P0108,1,82.0,0,96.3,131.2,103.5,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,13,1.07,False,False,True
+P0109,1,59.0,0,37.7,167.7,72.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,11,0.98,False,False,True
+P0110,1,83.0,1,70.4,66.7,74.9,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,11,2.31,False,False,True
+P0111,1,65.0,1,72.5,226.3,89.0,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,9,1.41,True,False,False
+P0112,1,74.0,1,89.6,151.8,63.5,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,5,1.31,False,False,True
+P0113,1,62.0,0,72.9,245.6,70.3,Unknown,1,1,0,0,0,0,Discharged healthy,0,0,2,1.13,False,False,True
+P0114,1,47.0,0,58.5,227.7,88.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.83,False,False,True
+P0115,1,62.0,0,133.2,242.6,87.0,Routine ICU medications,0,0,0,0,0,1,Chronic dialysis,1,3,3,1.5,True,False,False
+P0116,1,48.0,0,123.1,93.2,82.9,Routine ICU medications,1,0,1,1,0,1,Discharged healthy,0,0,10,2.0,False,False,True
+P0117,1,68.0,0,66.6,158.6,83.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.61,False,False,True
+P0118,1,51.0,1,99.3,199.3,84.8,Routine ICU medications,0,1,0,0,0,0,Death,0,0,5,0.6,False,True,False
+P0119,1,52.0,1,91.1,154.1,74.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.6,False,False,True
+P0120,1,73.0,1,132.6,256.3,77.5,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,3,0.5,False,False,True
+P0121,1,66.0,0,55.6,216.7,54.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0122,1,60.0,1,78.3,346.0,79.7,Vancomycin; Furosemide,1,1,0,0,0,0,Death,0,0,7,0.79,False,True,False
+P0123,1,48.0,1,71.9,229.6,84.7,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,2,1.53,False,False,True
+P0124,1,28.0,1,71.2,465.1,70.6,Routine ICU medications,0,0,1,1,0,0,Discharged healthy,0,0,9,1.74,False,False,True
+P0125,1,44.0,0,79.4,196.7,64.8,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P0126,1,69.0,0,70.4,177.7,72.8,Routine ICU medications,0,1,0,0,1,1,Chronic dialysis,0,0,7,1.59,True,False,False
+P0127,1,55.0,1,107.6,296.5,77.7,Routine ICU medications,0,0,1,0,0,0,Death,0,0,2,0.79,False,True,False
+P0128,1,72.0,1,87.0,85.0,65.5,Routine ICU medications,0,1,1,0,0,1,Chronic dialysis,1,4,4,0.64,True,False,False
+P0129,1,60.0,0,100.0,292.5,88.3,Routine ICU medications,0,1,0,0,0,1,Death,0,0,7,1.54,False,True,False
+P0130,1,54.0,0,63.5,178.2,76.2,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,9,1.56,False,False,True
+P0131,1,62.0,1,62.5,222.1,89.9,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,1.26,False,False,True
+P0132,1,62.0,0,115.8,125.8,92.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.88,False,False,True
+P0133,1,79.0,1,136.2,267.4,79.4,Routine ICU medications,1,1,0,0,0,0,Death,0,0,6,1.37,False,True,False
+P0134,1,37.0,0,79.8,118.0,70.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,1.22,False,False,True
+P0135,1,81.0,1,105.7,136.3,86.2,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,7,1.47,False,False,True
+P0136,1,56.0,1,133.9,295.3,79.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,7,0.82,False,False,True
+P0137,1,69.0,1,132.1,380.4,70.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,1.5,False,False,True
+P0138,1,77.0,0,69.3,7.6,78.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.17,False,False,True
+P0139,1,90.0,1,56.2,320.2,77.1,Routine ICU medications,1,1,1,0,0,1,Discharged healthy,0,0,6,1.11,False,False,True
+P0140,1,73.0,0,126.4,24.8,93.6,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,6,1.17,False,False,True
+P0141,1,36.0,1,111.6,319.2,66.8,Routine ICU medications,1,0,0,0,0,0,Death,0,0,9,0.84,False,True,False
+P0142,1,66.0,0,90.8,116.3,89.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,13,0.88,False,False,True
+P0143,1,39.0,0,85.6,139.2,86.6,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,3,0.62,False,False,True
+P0144,1,75.0,0,52.8,242.4,94.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,0.76,False,False,True
+P0145,1,47.0,0,92.0,270.4,80.7,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,13,0.99,False,False,True
+P0146,1,40.0,0,67.1,275.4,94.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,0.59,False,False,True
+P0147,1,80.0,0,78.7,70.9,81.9,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,3,1.26,False,False,True
+P0148,1,69.0,0,110.5,201.1,71.8,Routine ICU medications,1,0,1,0,0,0,Death,0,0,3,1.38,False,True,False
+P0149,1,45.0,1,77.4,211.2,81.6,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,6,1.8,False,False,True
+P0150,1,83.0,1,38.2,293.6,73.2,Unknown,1,1,0,0,0,0,Chronic dialysis,0,0,12,0.94,True,False,False
+P0151,1,52.0,1,63.8,442.8,71.3,Routine ICU medications,1,0,1,0,0,0,Death,0,0,12,0.95,False,True,False
+P0152,1,38.0,1,97.6,177.1,51.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,0.98,False,False,True
+P0153,1,72.0,0,102.6,325.2,70.7,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,0.89,False,False,True
+P0154,1,36.0,1,124.1,106.7,68.3,Routine ICU medications,0,1,1,1,0,1,Death,0,0,4,1.29,False,True,False
+P0155,1,24.0,0,119.7,360.9,83.1,Routine ICU medications,0,0,1,1,0,0,Discharged healthy,0,0,10,2.34,False,False,True
+P0156,1,72.0,0,114.0,309.4,68.7,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,1,13,0.53,False,False,True
+P0157,1,69.0,1,124.7,299.6,68.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,0.71,False,False,True
+P0158,1,62.0,0,96.7,104.0,89.0,Routine ICU medications,1,1,1,0,1,1,Discharged healthy,0,0,6,1.16,False,False,True
+P0159,1,57.0,1,94.9,174.9,77.9,Unknown,0,0,0,0,0,1,Death,0,0,4,1.21,False,True,False
+P0160,1,71.0,0,72.5,134.7,74.8,Routine ICU medications,1,0,0,0,0,1,Death,0,0,8,0.5,False,True,False
+P0161,1,39.0,1,130.4,387.0,75.4,Vancomycin; Furosemide,0,0,1,0,0,0,Discharged healthy,0,0,5,1.05,False,False,True
+P0162,1,46.0,0,119.0,131.0,97.3,Vancomycin; Furosemide,0,1,0,1,0,0,Chronic dialysis,0,0,9,1.77,True,False,False
+P0163,1,44.0,1,72.1,265.4,67.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.96,False,False,True
+P0164,1,64.0,0,75.5,57.6,84.6,Vancomycin; Furosemide,0,1,1,0,0,0,Discharged healthy,0,0,5,0.89,False,False,True
+P0165,1,45.0,0,105.0,166.9,89.3,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,8,0.73,False,False,True
+P0166,1,53.0,0,68.2,269.7,73.6,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,12,0.63,False,False,True
+P0167,1,61.0,1,74.1,141.7,69.9,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,12,1.37,False,False,True
+P0168,1,83.0,1,132.3,93.3,67.2,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,14,1.42,False,False,True
+P0169,1,57.0,0,58.1,115.6,69.2,Routine ICU medications,1,0,0,0,1,1,Discharged healthy,1,1,14,1.14,False,False,True
+P0170,1,65.0,1,99.4,202.9,71.1,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,7,1.36,False,False,True
+P0171,1,48.0,1,66.7,241.8,78.8,Unknown,0,0,0,1,0,0,Discharged healthy,0,0,3,1.52,False,False,True
+P0172,1,78.0,0,84.6,133.9,90.8,Routine ICU medications,1,1,0,1,0,1,Discharged healthy,0,0,4,2.12,False,False,True
+P0173,1,62.0,1,107.4,268.3,87.6,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,3,1.15,True,False,False
+P0174,1,64.0,1,82.9,205.1,95.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.18,False,False,True
+P0175,1,40.0,1,103.9,206.7,68.7,Routine ICU medications,1,0,0,0,1,0,Death,0,0,7,0.75,False,True,False
+P0176,1,59.0,1,158.05,310.9,80.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,4,1.57,False,False,True
+P0177,1,78.0,1,110.0,295.1,95.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.94,False,False,True
+P0178,1,53.0,0,74.3,283.6,74.5,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,13,1.15,False,False,True
+P0179,1,71.0,0,120.1,218.3,80.2,Unknown,0,1,0,1,0,1,Discharged healthy,0,0,12,1.42,False,False,True
+P0180,1,71.0,0,110.0,241.4,104.9,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,3,10,0.67,False,False,True
+P0181,1,19.0,1,122.2,286.0,75.4,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,2,1.93,False,False,True
+P0182,1,81.0,0,66.0,187.2,86.0,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,3,1.76,False,False,True
+P0183,1,67.0,1,79.9,211.1,80.4,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,1,11,0.5,False,False,True
+P0184,1,72.0,1,54.0,193.2,85.1,Routine ICU medications,0,1,0,1,0,1,Chronic dialysis,0,0,4,1.81,True,False,False
+P0185,1,68.0,0,111.3,344.0,87.9,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,10,0.96,False,False,True
+P0186,1,86.0,0,83.5,166.0,75.5,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,2,1.22,False,False,True
+P0187,1,68.0,0,90.6,207.6,64.5,Routine ICU medications,1,0,0,0,0,1,Death,0,0,14,0.97,False,True,False
+P0188,1,65.0,0,52.0,311.4,65.6,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,14,0.88,False,False,True
+P0189,1,79.0,0,93.2,174.7,58.1,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,9,1.64,False,False,True
+P0190,1,60.0,0,113.1,341.9,77.3,Routine ICU medications,1,1,0,0,0,0,Death,0,0,6,0.64,False,True,False
+P0191,1,90.0,1,82.3,199.9,83.6,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,14,1.5,False,False,True
+P0192,1,73.0,0,80.0,137.8,75.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.12,False,False,True
+P0193,1,49.0,0,111.7,179.9,78.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,5,0.69,False,False,True
+P0194,1,54.0,0,99.7,245.2,81.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.98,False,False,True
+P0195,1,78.0,0,114.1,237.9,75.6,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,5,0.84,False,False,True
+P0196,1,32.0,0,64.1,76.8,74.6,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,7,1.25,False,False,True
+P0197,1,54.0,0,86.3,188.8,82.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.11,False,False,True
+P0198,1,78.0,1,82.1,371.8,85.4,Vancomycin; Furosemide,0,1,0,1,0,1,Discharged healthy,1,3,4,1.95,False,False,True
+P0199,1,72.0,0,109.1,250.4,69.9,Routine ICU medications,1,0,0,0,0,1,Death,0,0,7,0.9,False,True,False
+P0200,1,50.0,0,84.1,216.1,73.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,1.06,False,False,True
+P0201,1,72.0,1,72.7,182.4,66.6,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,2,1.31,False,False,True
+P0202,1,70.0,0,77.9,127.4,95.4,Unknown,1,1,0,1,0,1,Death,1,4,3,1.69,False,True,False
+P0203,1,66.0,0,111.6,240.4,73.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.65,False,False,True
+P0204,1,76.0,1,59.2,43.0,79.7,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,5,0.5,False,False,True
+P0205,1,61.0,1,115.7,297.0,87.8,Vancomycin; Furosemide,0,1,0,0,0,1,Chronic dialysis,0,0,7,0.92,True,False,False
+P0206,1,79.0,1,46.0,289.3,79.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.73,False,False,True
+P0207,1,68.0,1,84.2,148.3,88.3,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,2,8,1.23,False,False,True
+P0208,1,71.0,1,61.3,72.9,81.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.52,False,False,True
+P0209,1,63.0,0,113.3,199.4,62.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,1.42,False,False,True
+P0210,1,59.0,1,76.2,239.7,75.7,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,11,0.94,False,False,True
+P0211,1,71.0,0,97.1,156.0,87.8,Routine ICU medications,0,0,0,1,1,1,Discharged healthy,0,0,2,1.7,False,False,True
+P0212,1,51.0,0,94.1,109.4,76.0,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,4,2.29,False,False,True
+P0213,1,90.0,0,49.8,246.8,80.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.85,False,False,True
+P0214,1,56.0,0,87.1,252.5,85.7,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,3,1.41,False,False,True
+P0215,1,66.0,1,91.8,238.8,72.1,Vancomycin; Furosemide,0,0,0,1,0,0,Discharged healthy,0,0,13,2.28,False,False,True
+P0216,1,63.0,1,97.8,137.9,77.1,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,1,2,12,1.58,False,False,True
+P0217,1,47.0,1,62.1,206.8,96.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.46,False,False,True
+P0218,1,42.0,1,55.1,16.4,79.7,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,4,10,1.15,False,False,True
+P0219,1,53.0,0,114.2,121.8,75.9,Routine ICU medications,1,0,1,1,0,0,Discharged healthy,0,0,6,1.71,False,False,True
+P0220,1,56.0,0,101.8,249.6,69.3,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,3,1.49,False,False,True
+P0221,1,70.0,0,110.8,77.5,78.2,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,3,6,0.94,False,False,True
+P0222,1,57.0,1,110.1,247.9,76.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.94,False,False,True
+P0223,1,82.0,1,77.9,89.3,70.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.02,False,False,True
+P0224,1,86.0,0,83.2,209.3,79.8,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,1,3,4,1.24,False,False,True
+P0225,1,58.0,0,15.8,174.7,89.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.81,False,False,True
+P0226,1,75.0,0,95.0,105.4,80.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,1.03,False,False,True
+P0227,1,40.0,1,100.0,265.5,67.4,Routine ICU medications,1,0,1,1,0,1,Discharged healthy,0,0,4,1.48,False,False,True
+P0228,1,69.0,0,77.4,320.1,81.1,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,6,1.34,False,False,True
+P0229,1,78.0,0,120.4,194.2,84.8,Vancomycin; Furosemide,0,0,1,0,0,0,Discharged healthy,0,0,9,0.81,False,False,True
+P0230,1,29.0,0,87.1,182.7,87.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,1.91,False,False,True
+P0231,1,70.0,1,91.2,191.0,74.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.0,False,False,True
+P0232,1,59.0,0,64.5,179.8,90.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P0233,1,78.0,1,74.5,184.3,74.1,Vancomycin; Furosemide,0,0,0,0,0,1,Discharged healthy,0,0,7,1.39,False,False,True
+P0234,1,65.0,0,57.4,283.8,94.4,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,4,1.25,True,False,False
+P0235,1,90.0,1,103.9,285.2,82.6,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,9,1.47,True,False,False
+P0236,1,90.0,0,35.3,103.8,64.6,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,7,1.68,False,False,True
+P0237,1,71.0,0,78.9,378.3,98.9,Routine ICU medications,1,1,0,0,0,0,Death,0,0,10,1.03,False,True,False
+P0238,1,73.0,0,79.1,87.9,72.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.17,False,False,True
+P0239,1,60.0,1,56.6,372.8,93.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.33,False,False,True
+P0240,1,65.0,0,83.7,281.2,60.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.95,False,False,True
+P0241,1,77.0,1,106.6,266.5,96.8,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,13,0.88,False,False,True
+P0242,1,62.0,1,71.0,237.1,90.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.87,False,False,True
+P0243,1,61.0,1,96.9,281.4,83.2,Vancomycin; Furosemide,0,0,0,1,0,1,Discharged healthy,0,0,7,2.04,False,False,True
+P0244,1,83.0,0,112.9,311.8,91.6,Vancomycin; Furosemide,1,0,1,0,0,0,Death,0,0,9,1.0,False,True,False
+P0245,1,89.0,0,51.0,111.9,69.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.57,False,False,True
+P0246,1,54.0,1,138.5,214.5,61.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,1.03,False,False,True
+P0247,1,82.0,1,114.3,147.3,78.5,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,9,1.52,False,False,True
+P0248,1,31.0,1,104.2,408.9,77.5,Routine ICU medications,0,0,0,0,1,0,Death,0,0,7,1.48,False,True,False
+P0249,1,58.0,1,87.1,180.9,80.4,Unknown,0,0,1,0,0,0,Discharged healthy,0,0,12,1.69,False,False,True
+P0250,1,74.0,1,34.5,150.0,80.0,Routine ICU medications,1,0,0,1,0,1,Discharged healthy,0,0,11,2.04,False,False,True
+P0251,1,40.0,0,137.6,290.5,80.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.9,False,False,True
+P0252,1,80.0,0,82.8,213.0,77.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.5,False,False,True
+P0253,1,85.0,0,152.5,300.8,75.5,Routine ICU medications,0,0,0,1,0,1,Chronic dialysis,0,0,13,1.89,True,False,False
+P0254,1,52.0,0,77.6,129.4,76.2,Routine ICU medications,1,0,0,1,0,0,Chronic dialysis,0,0,13,1.27,True,False,False
+P0255,1,59.0,0,150.2,242.4,65.6,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,3,0.76,False,False,True
+P0256,1,27.0,0,121.6,306.4,74.5,Routine ICU medications,0,1,0,1,0,1,Death,0,0,4,2.33,False,True,False
+P0257,1,73.0,0,95.6,460.3,92.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,1.15,False,False,True
+P0258,1,65.0,0,104.4,345.3,84.1,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,3,1.15,False,False,True
+P0259,1,71.0,0,103.5,367.4,86.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.08,False,False,True
+P0260,1,48.0,0,49.0,117.1,55.2,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,4,1.28,False,False,True
+P0261,1,56.0,0,122.5,112.8,78.5,Routine ICU medications,0,0,0,1,0,0,Death,0,0,12,1.54,False,True,False
+P0262,1,52.0,0,130.6,276.7,82.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,10,1.12,False,False,True
+P0263,1,55.0,1,80.7,266.6,88.7,Routine ICU medications,0,1,0,0,0,0,Death,0,0,8,0.93,False,True,False
+P0264,1,60.0,0,81.3,82.0,95.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,1.38,False,False,True
+P0265,1,62.0,0,110.4,267.3,92.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,0.67,False,False,True
+P0266,1,80.0,0,84.5,267.7,83.1,Routine ICU medications,0,0,0,0,0,1,Death,1,2,6,0.56,False,True,False
+P0267,1,73.0,0,49.9,76.5,84.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,1.13,False,False,True
+P0268,1,90.0,1,122.6,356.8,87.6,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,6,0.94,False,False,True
+P0269,1,59.0,0,90.0,268.1,85.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.5,False,False,True
+P0270,1,47.0,1,105.3,322.9,72.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.44,False,False,True
+P0271,1,36.0,1,84.0,124.1,81.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,1.25,False,False,True
+P0272,1,44.0,0,127.6,333.0,61.5,Vancomycin; Furosemide,1,1,0,0,1,1,Death,0,0,10,1.1,False,True,False
+P0273,1,70.0,1,52.5,306.8,66.2,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,14,1.13,True,False,False
+P0274,1,45.0,0,96.7,201.8,80.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,0.5,False,False,True
+P0275,1,90.0,1,105.6,157.6,82.1,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,2,0.5,False,False,True
+P0276,1,40.0,0,96.1,42.1,82.6,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,11,0.5,True,False,False
+P0277,1,21.0,1,92.2,298.8,69.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,1.06,False,False,True
+P0278,1,81.0,1,51.3,155.6,75.6,Routine ICU medications,0,1,0,1,0,0,Death,0,0,13,1.93,False,True,False
+P0279,1,54.0,0,56.7,151.5,70.6,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,0.86,False,False,True
+P0280,1,73.0,0,79.8,181.2,96.8,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,11,1.1,False,False,True
+P0281,1,86.0,1,98.7,190.5,70.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.5,False,False,True
+P0282,1,68.0,0,92.6,135.7,96.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,0.67,False,False,True
+P0283,1,63.0,1,85.4,214.6,90.1,Routine ICU medications,1,1,1,1,0,0,Discharged healthy,0,0,7,1.96,False,False,True
+P0284,1,76.0,0,70.2,242.5,61.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.32,False,False,True
+P0285,1,63.0,0,54.7,177.5,72.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,1.57,False,False,True
+P0286,1,78.0,0,141.9,118.6,82.5,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,0,0,14,1.26,False,False,True
+P0287,1,41.0,1,73.4,157.1,75.7,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,12,0.89,False,False,True
+P0288,1,57.0,0,53.6,220.1,70.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,1.03,False,False,True
+P0289,1,35.0,1,78.5,241.5,85.3,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,3,1.82,False,False,True
+P0290,1,38.0,1,151.5,190.2,88.8,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,11,1.27,False,False,True
+P0291,1,89.0,1,53.4,207.9,89.3,Routine ICU medications,0,1,0,0,0,1,Chronic dialysis,0,0,3,0.5,True,False,False
+P0292,1,63.0,1,66.3,128.3,68.0,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,3,1.53,True,False,False
+P0293,1,70.0,0,62.9,189.5,73.9,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,3,2.05,False,False,True
+P0294,1,61.0,1,89.1,296.5,71.1,Vancomycin; Furosemide,1,0,1,0,0,1,Discharged healthy,1,1,2,1.0,False,False,True
+P0295,1,58.0,1,56.2,0.0,95.5,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,2,0.99,False,False,True
+P0296,1,77.0,1,48.5,298.2,73.9,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,13,1.18,False,False,True
+P0297,1,53.0,1,101.9,117.6,77.7,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,10,1.2,True,False,False
+P0298,1,86.0,0,92.4,149.1,72.5,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,7,0.83,False,False,True
+P0299,1,69.0,0,37.4,403.3,83.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,1.73,False,False,True
+P0300,1,55.0,1,114.3,163.9,77.3,Routine ICU medications,0,0,0,1,0,1,Chronic dialysis,1,2,13,1.57,True,False,False
+P0301,1,68.0,1,89.0,313.9,78.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,0.5,False,False,True
+P0302,1,90.0,0,85.4,292.9,87.1,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0303,1,37.0,1,76.8,265.5,82.8,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,1,1,8,2.82,False,False,True
+P0304,1,55.0,1,53.4,275.6,68.8,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,4,1.08,False,False,True
+P0305,1,63.0,1,95.1,361.9,91.6,Vancomycin; Furosemide,0,1,1,0,0,1,Death,0,0,11,1.53,False,True,False
+P0306,1,24.0,1,137.6,194.2,93.4,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,4,0.89,False,False,True
+P0307,1,86.0,0,48.7,199.1,89.6,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,11,0.81,False,False,True
+P0308,1,50.0,1,40.7,149.2,84.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,1.14,False,False,True
+P0309,1,45.0,1,94.1,153.7,64.4,Routine ICU medications,0,0,0,0,0,0,Death,0,0,5,1.38,False,True,False
+P0310,1,43.0,1,88.6,311.4,79.1,Routine ICU medications,1,1,0,1,0,1,Discharged healthy,0,0,5,2.32,False,False,True
+P0311,1,24.0,1,91.8,125.2,77.9,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,2,2.28,False,False,True
+P0312,1,67.0,1,54.6,152.0,69.2,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,1,3,13,1.49,False,False,True
+P0313,1,58.0,0,40.9,197.7,72.2,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,8,1.48,False,False,True
+P0314,1,67.0,1,118.1,6.4,82.5,Routine ICU medications,0,1,1,0,0,0,Death,0,0,5,1.03,False,True,False
+P0315,1,69.0,0,90.1,174.3,63.3,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,6,0.87,False,False,True
+P0316,1,67.0,1,93.9,244.2,58.8,Routine ICU medications,1,1,1,0,0,1,Discharged healthy,0,0,5,1.09,False,False,True
+P0317,1,90.0,0,115.9,101.5,76.9,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,10,1.02,False,False,True
+P0318,1,74.0,1,103.2,232.1,78.2,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,10,1.16,False,False,True
+P0319,1,56.0,1,116.7,180.5,85.1,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,2,0.99,False,False,True
+P0320,1,90.0,0,63.7,168.0,84.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.87,False,False,True
+P0321,1,69.0,1,86.0,229.2,72.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,1.22,False,False,True
+P0322,1,61.0,1,54.9,338.1,75.0,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,13,1.38,False,False,True
+P0323,1,82.0,1,78.9,169.4,83.5,Routine ICU medications,0,0,0,0,0,0,Death,0,0,2,1.63,False,True,False
+P0324,1,45.0,1,64.4,201.6,72.9,Routine ICU medications,0,0,0,0,0,0,Death,0,0,11,0.91,False,True,False
+P0325,1,74.0,1,70.8,60.9,77.8,Routine ICU medications,0,0,1,0,0,0,Death,0,0,4,1.39,False,True,False
+P0326,1,32.0,0,48.6,302.9,87.3,Routine ICU medications,0,1,0,0,0,0,Death,0,0,2,1.29,False,True,False
+P0327,1,64.0,0,96.4,294.1,79.7,Vancomycin; Furosemide,0,0,0,0,0,1,Death,0,0,12,1.22,False,True,False
+P0328,1,73.0,1,56.3,242.8,90.9,Vancomycin; Furosemide,0,1,0,0,0,0,Death,0,0,6,1.26,False,True,False
+P0329,1,47.0,0,124.4,132.2,88.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.5,False,False,True
+P0330,1,61.0,0,119.9,292.9,74.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,1.18,False,False,True
+P0331,1,41.0,1,72.1,310.0,85.8,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,14,0.78,False,False,True
+P0332,1,82.0,0,102.1,146.9,82.1,Vancomycin; Furosemide,1,0,0,1,1,0,Death,0,0,9,1.4,False,True,False
+P0333,1,24.0,0,81.9,357.7,67.2,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,8,0.68,False,False,True
+P0334,1,68.0,1,58.1,268.9,74.3,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,13,1.07,False,False,True
+P0335,1,65.0,0,86.0,295.9,53.5,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,14,1.08,False,False,True
+P0336,1,62.0,0,158.05,394.6,79.4,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,7,0.67,False,False,True
+P0337,1,62.0,0,50.4,269.4,82.1,Routine ICU medications,1,0,0,1,0,1,Chronic dialysis,0,0,6,2.02,True,False,False
+P0338,1,42.0,0,107.4,399.4,69.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,11,1.29,False,False,True
+P0339,1,59.0,0,126.7,330.4,74.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0340,1,59.0,1,115.9,267.1,69.0,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,0.7,False,False,True
+P0341,1,57.0,1,66.8,222.7,73.8,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,2,4,1.19,False,False,True
+P0342,1,47.0,0,58.4,203.5,70.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.02,False,False,True
+P0343,1,31.0,0,107.8,463.2,89.9,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,1.12,False,False,True
+P0344,1,71.0,0,117.1,178.2,86.5,Routine ICU medications,0,0,1,0,0,1,Death,1,2,4,1.22,False,True,False
+P0345,1,46.0,1,100.5,263.7,88.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.51,False,False,True
+P0346,1,31.0,0,83.0,197.3,65.3,Routine ICU medications,0,1,0,1,0,0,Chronic dialysis,0,0,9,1.47,True,False,False
+P0347,1,64.0,0,76.2,196.4,78.9,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,0,0,10,0.95,False,False,True
+P0348,1,61.0,0,95.2,282.1,88.5,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,12,1.19,False,False,True
+P0349,1,52.0,1,49.6,218.2,79.3,Routine ICU medications,0,1,0,1,0,0,Chronic dialysis,0,0,8,1.83,True,False,False
+P0350,1,90.0,1,104.7,87.8,66.4,Routine ICU medications,0,0,0,0,0,0,Death,0,0,8,0.67,False,True,False
+P0351,1,64.0,1,105.5,211.5,58.7,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,11,1.0,False,False,True
+P0352,1,47.0,1,56.1,376.1,100.6,Routine ICU medications,1,0,0,0,0,0,Death,0,0,9,1.28,False,True,False
+P0353,1,49.0,1,90.7,121.9,71.3,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,12,0.97,False,False,True
+P0354,1,49.0,1,118.7,287.5,100.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,0.62,False,False,True
+P0355,1,62.0,0,107.2,132.6,92.2,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,5,2.11,False,False,True
+P0356,1,79.0,0,106.9,252.1,79.9,Vancomycin; Furosemide,0,0,1,0,0,0,Discharged healthy,0,0,13,0.84,False,False,True
+P0357,1,90.0,0,121.2,307.5,75.4,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,3,12,0.55,False,False,True
+P0358,1,70.0,1,105.2,213.3,69.4,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,2,10,0.94,False,False,True
+P0359,1,61.0,1,101.3,408.9,64.9,Unknown,0,1,1,0,0,1,Chronic dialysis,1,3,11,1.23,True,False,False
+P0360,1,29.0,0,110.3,198.6,81.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,1.05,False,False,True
+P0361,1,78.0,0,96.0,223.8,57.7,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,3,1.26,False,False,True
+P0362,1,65.0,0,42.8,163.5,79.4,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,4,7,0.96,False,False,True
+P0363,1,70.0,0,106.4,243.4,74.7,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,4,1.23,False,False,True
+P0364,1,70.0,0,81.1,322.5,84.4,Vancomycin; Furosemide,1,0,0,1,0,1,Chronic dialysis,0,0,14,1.69,True,False,False
+P0365,1,62.0,0,85.4,214.2,91.8,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,3,2.28,False,False,True
+P0366,1,37.0,1,128.5,335.4,76.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.97,False,False,True
+P0367,1,47.0,1,101.2,398.7,62.6,Vancomycin; Furosemide,0,0,0,0,0,0,Death,0,0,7,0.5,False,True,False
+P0368,1,90.0,1,51.8,197.1,86.9,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,12,1.22,False,False,True
+P0369,1,64.0,1,81.7,164.2,84.7,Routine ICU medications,0,1,1,0,0,0,Chronic dialysis,0,0,6,0.62,True,False,False
+P0370,1,51.0,0,59.3,257.0,71.4,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,1,3,11,0.61,False,False,True
+P0371,1,26.0,1,100.5,154.6,67.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,2,0.82,False,False,True
+P0372,1,39.0,0,66.6,241.6,66.2,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,14,1.12,False,False,True
+P0373,1,52.0,1,122.3,295.8,65.3,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,3,0.98,False,False,True
+P0374,1,64.0,1,83.0,325.9,72.7,Vancomycin; Furosemide,0,0,0,1,0,1,Discharged healthy,0,0,12,1.45,False,False,True
+P0375,1,69.0,1,63.3,166.0,89.1,Routine ICU medications,0,0,0,0,0,0,Death,0,0,7,1.23,False,True,False
+P0376,1,53.0,0,68.2,250.8,79.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,5,0.75,False,False,True
+P0377,1,68.0,0,109.2,264.4,89.1,Routine ICU medications,0,0,1,0,1,0,Discharged healthy,0,0,7,0.84,False,False,True
+P0378,1,51.0,1,80.0,131.5,81.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.07,False,False,True
+P0379,1,57.0,1,59.3,225.5,81.9,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,13,1.63,False,False,True
+P0380,1,59.0,1,91.4,222.1,82.1,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,3,0.5,True,False,False
+P0381,1,37.0,0,123.1,76.5,62.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P0382,1,57.0,0,113.4,304.6,76.8,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,10,0.98,False,False,True
+P0383,1,62.0,1,75.8,231.5,84.2,Routine ICU medications,0,1,1,0,1,0,Discharged healthy,0,0,2,1.2,False,False,True
+P0384,1,57.0,1,105.8,80.8,71.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.05,False,False,True
+P0385,1,72.0,0,118.4,337.0,74.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,1.72,False,False,True
+P0386,1,37.0,0,70.6,163.8,68.9,Vancomycin; Furosemide,0,0,0,1,0,1,Discharged healthy,0,0,7,1.92,False,False,True
+P0387,1,56.0,0,74.7,204.5,73.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.62,False,False,True
+P0388,1,58.0,0,88.5,0.0,71.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.5,False,False,True
+P0389,1,48.0,1,133.4,67.0,70.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,0.91,False,False,True
+P0390,1,90.0,0,82.6,111.6,80.1,Routine ICU medications,0,0,0,1,1,1,Chronic dialysis,0,0,2,1.8,True,False,False
+P0391,1,68.0,0,124.6,181.8,70.9,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P0392,1,30.0,1,81.6,362.1,83.2,Unknown,0,0,0,0,0,0,Discharged healthy,0,0,9,1.24,False,False,True
+P0393,1,62.0,0,74.9,295.0,65.8,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,6,1.41,False,False,True
+P0394,1,79.0,1,85.7,399.0,50.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.34,False,False,True
+P0395,1,79.0,0,58.6,136.2,84.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.68,False,False,True
+P0396,1,83.0,1,79.8,141.4,63.0,Routine ICU medications,0,1,0,1,1,0,Discharged healthy,0,0,8,2.23,False,False,True
+P0397,1,44.0,1,78.5,307.6,92.4,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,12,1.73,True,False,False
+P0398,1,53.0,1,78.4,363.8,75.0,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,7,1.53,False,False,True
+P0399,1,66.0,0,79.1,258.1,87.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.91,False,False,True
+P0400,1,50.0,1,91.0,217.0,62.3,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,14,1.72,False,False,True
+P0401,1,59.0,0,102.4,185.3,93.7,Routine ICU medications,0,1,0,0,0,0,Death,0,0,10,0.95,False,True,False
+P0402,1,76.0,0,71.4,249.6,96.8,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,1,7,0.89,False,False,True
+P0403,1,58.0,1,92.3,146.6,63.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.78,False,False,True
+P0404,1,79.0,0,110.2,135.7,82.2,Routine ICU medications,0,1,0,1,0,1,Death,0,0,14,2.24,False,True,False
+P0405,1,57.0,1,86.8,247.4,81.4,Routine ICU medications,0,0,1,1,0,1,Discharged healthy,1,3,3,1.46,False,False,True
+P0406,1,55.0,1,72.7,228.7,67.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,0.5,False,False,True
+P0407,1,31.0,1,94.4,287.8,70.8,Routine ICU medications,0,0,1,1,0,1,Discharged healthy,1,1,12,1.76,False,False,True
+P0408,1,62.0,1,60.5,122.9,73.4,Routine ICU medications,0,0,1,0,1,0,Discharged healthy,0,0,10,0.54,False,False,True
+P0409,1,68.0,0,87.1,184.2,88.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.01,False,False,True
+P0410,1,58.0,0,101.2,0.0,65.4,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,14,1.56,False,False,True
+P0411,1,57.0,0,52.0,166.5,82.7,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,14,1.33,False,False,True
+P0412,1,55.0,1,101.8,358.9,81.0,Routine ICU medications,1,0,0,0,0,0,Chronic dialysis,0,0,7,1.26,True,False,False
+P0413,1,57.0,0,116.0,313.5,87.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,7,0.84,False,False,True
+P0414,1,77.0,0,82.7,263.1,98.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.35,False,False,True
+P0415,1,35.0,0,87.1,179.2,75.2,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,13,0.63,True,False,False
+P0416,1,86.0,1,79.9,20.7,76.4,Routine ICU medications,1,0,0,0,0,0,Death,0,0,12,1.2,False,True,False
+P0417,1,49.0,0,79.4,171.8,79.3,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,2,1.58,False,False,True
+P0418,1,76.0,1,112.1,109.3,69.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,14,1.06,False,False,True
+P0419,1,59.0,0,120.8,245.2,70.2,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,5,0.82,True,False,False
+P0420,1,80.0,1,95.5,84.0,74.8,Vancomycin; Furosemide,1,1,0,0,0,1,Discharged healthy,0,0,13,1.29,False,False,True
+P0421,1,60.0,0,57.5,320.5,86.0,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0422,1,53.0,0,100.5,212.9,72.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,0.52,False,False,True
+P0423,1,58.0,0,95.7,91.9,65.0,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,8,1.45,False,False,True
+P0424,1,51.0,1,106.8,208.8,63.1,Routine ICU medications,1,1,0,0,1,1,Death,0,0,9,0.69,False,True,False
+P0425,1,49.0,0,93.4,200.1,72.0,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,6,1.19,False,False,True
+P0426,1,34.0,0,119.9,198.5,70.9,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,8,0.5,False,False,True
+P0427,1,65.0,1,64.2,324.7,80.8,Routine ICU medications,1,0,0,0,0,1,Chronic dialysis,0,0,12,1.72,True,False,False
+P0428,1,34.0,1,97.8,319.1,77.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,0.82,False,False,True
+P0429,1,28.0,0,82.1,292.5,87.6,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,5,1.27,False,False,True
+P0430,1,72.0,1,74.7,300.4,83.0,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,8,1.11,False,False,True
+P0431,1,77.0,1,85.1,165.6,76.7,Vancomycin; Furosemide,0,0,0,0,0,1,Discharged healthy,0,0,7,0.5,False,False,True
+P0432,1,79.0,1,65.9,176.9,69.4,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,8,1.76,False,False,True
+P0433,1,62.0,1,54.7,145.1,71.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.85,False,False,True
+P0434,1,90.0,1,113.0,153.6,79.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P0435,1,34.0,1,90.2,155.1,66.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0436,1,63.0,0,71.2,272.8,69.9,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,9,1.36,False,False,True
+P0437,1,54.0,0,79.5,163.1,63.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.3,False,False,True
+P0438,1,71.0,0,121.7,293.9,69.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,12,0.93,False,False,True
+P0439,1,49.0,0,80.6,232.9,71.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.18,False,False,True
+P0440,1,34.0,1,90.7,24.8,71.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,0.92,False,False,True
+P0441,1,67.0,0,58.7,342.5,83.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P0442,1,57.0,0,126.9,186.8,104.9,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,3,0.67,False,False,True
+P0443,1,31.0,0,77.7,293.8,76.4,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,3,0.64,False,False,True
+P0444,1,40.0,0,87.5,270.2,81.8,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,6,2.16,False,False,True
+P0445,1,61.0,1,79.0,256.2,58.1,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,5,2.5,False,False,True
+P0446,1,65.0,1,108.3,317.1,93.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,0.56,False,False,True
+P0447,1,73.0,1,47.8,187.3,80.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.17,False,False,True
+P0448,1,45.0,0,102.1,127.0,74.5,Vancomycin; Furosemide,1,0,0,0,1,1,Discharged healthy,0,0,3,1.25,False,False,True
+P0449,1,32.0,0,100.5,44.0,82.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.19,False,False,True
+P0450,1,30.0,0,76.2,105.9,68.0,Routine ICU medications,0,1,0,0,0,1,Chronic dialysis,0,0,9,0.71,True,False,False
+P0451,1,64.0,0,87.6,185.2,83.0,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,14,1.22,False,False,True
+P0452,1,59.0,1,103.8,281.3,76.2,Unknown,1,0,0,0,0,1,Discharged healthy,0,0,13,0.6,False,False,True
+P0453,1,57.0,1,130.0,265.1,80.6,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,1.11,False,False,True
+P0454,1,50.0,1,124.7,307.2,94.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.59,False,False,True
+P0455,1,46.0,1,118.5,278.3,67.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,6,0.77,False,False,True
+P0456,1,29.0,0,100.2,178.2,79.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,14,0.99,False,False,True
+P0457,1,70.0,0,40.3,262.4,78.9,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,5,1.18,False,False,True
+P0458,1,26.0,0,84.4,294.9,68.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.81,False,False,True
+P0459,1,45.0,0,37.8,211.8,73.8,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,7,1.72,False,False,True
+P0460,1,37.0,0,33.1,103.2,80.3,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,4,1.76,False,False,True
+P0461,1,52.0,1,109.1,133.2,88.3,Routine ICU medications,1,0,0,0,1,0,Discharged healthy,0,0,8,0.64,False,False,True
+P0462,1,77.0,0,116.0,137.8,61.6,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,10,1.96,False,False,True
+P0463,1,50.0,0,129.3,299.1,79.3,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,13,0.99,False,False,True
+P0464,1,90.0,0,72.9,187.9,76.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.82,False,False,True
+P0465,1,66.0,0,62.7,255.0,73.3,Routine ICU medications,0,1,0,0,1,0,Chronic dialysis,0,0,11,0.71,True,False,False
+P0466,1,59.0,0,102.9,317.1,81.9,Routine ICU medications,1,0,1,1,0,0,Discharged healthy,0,0,12,1.78,False,False,True
+P0467,1,57.0,0,75.3,266.5,62.7,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,10,0.81,False,False,True
+P0468,1,64.0,0,85.6,121.0,75.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.71,False,False,True
+P0469,1,59.0,1,76.2,236.7,89.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.1,False,False,True
+P0470,1,54.0,1,67.1,309.4,82.6,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,7,0.5,False,False,True
+P0471,1,26.0,0,128.4,82.3,73.9,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,5,1.46,False,False,True
+P0472,1,50.0,1,56.5,186.0,85.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.31,False,False,True
+P0473,1,36.0,0,93.0,206.2,75.7,Routine ICU medications,1,0,0,0,1,0,Discharged healthy,0,0,10,1.15,False,False,True
+P0474,1,62.0,0,122.5,278.5,65.7,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,1.09,False,False,True
+P0475,1,51.0,1,94.9,132.8,79.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.01,False,False,True
+P0476,1,77.0,0,87.9,207.6,88.2,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,5,1.62,False,False,True
+P0477,1,56.0,0,102.6,2.8,56.2,Routine ICU medications,1,0,1,0,0,1,Discharged healthy,1,3,6,1.35,False,False,True
+P0478,1,90.0,0,99.2,409.1,64.4,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,4,0.5,False,False,True
+P0479,1,63.0,0,96.3,275.1,84.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,14,0.6,False,False,True
+P0480,1,90.0,1,61.8,370.9,78.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,7,1.21,False,False,True
+P0481,1,66.0,1,96.9,237.7,74.2,Routine ICU medications,0,1,1,0,0,1,Death,1,2,3,0.94,False,True,False
+P0482,1,75.0,1,20.0,189.6,87.5,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,1.55,False,False,True
+P0483,1,58.0,0,108.7,211.0,98.7,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,1,6,1.19,False,False,True
+P0484,1,40.0,0,45.3,212.4,73.2,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,1,3,5,1.84,False,False,True
+P0485,1,72.0,0,76.1,246.1,67.5,Routine ICU medications,1,0,1,0,0,0,Death,0,0,12,1.24,False,True,False
+P0486,1,57.0,0,71.0,390.9,70.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.11,False,False,True
+P0487,1,75.0,0,79.0,294.0,94.6,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,2,1.41,True,False,False
+P0488,1,84.0,1,85.9,180.6,70.0,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,7,0.98,False,False,True
+P0489,1,50.0,0,45.2,26.1,84.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,0.55,False,False,True
+P0490,1,69.0,0,84.1,80.5,93.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.03,False,False,True
+P0491,1,30.0,1,101.5,54.0,74.2,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,4,1.3,False,False,True
+P0492,1,72.0,1,62.6,134.9,83.3,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,5,1.06,True,False,False
+P0493,1,39.0,0,71.6,299.8,83.1,Routine ICU medications,1,1,1,0,0,0,Death,0,0,14,1.3,False,True,False
+P0494,1,46.0,1,67.7,176.8,82.2,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,14,1.43,True,False,False
+P0495,1,46.0,1,124.4,206.0,69.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.71,False,False,True
+P0496,1,57.0,1,101.7,328.8,79.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.99,False,False,True
+P0497,1,58.0,0,90.2,91.8,87.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,1.1,False,False,True
+P0498,1,83.0,0,56.1,284.3,94.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,0.96,False,False,True
+P0499,1,65.0,0,25.0,162.7,71.8,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,11,1.02,False,False,True
+P0500,1,39.0,0,130.0,150.8,61.3,Vancomycin; Furosemide,0,0,1,0,0,0,Discharged healthy,0,0,13,1.13,False,False,True
+P0501,1,58.0,0,55.9,367.5,70.8,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P0502,1,36.0,1,66.8,237.3,69.2,Unknown,1,1,0,0,0,0,Discharged healthy,0,0,10,1.97,False,False,True
+P0503,1,66.0,0,73.7,132.1,73.5,Routine ICU medications,1,0,0,0,0,0,Death,0,0,2,1.16,False,True,False
+P0504,1,85.0,0,101.3,201.1,92.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.04,False,False,True
+P0505,1,71.0,1,91.8,104.3,80.5,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,6,1.98,False,False,True
+P0506,1,60.0,1,103.6,170.9,88.5,Routine ICU medications,1,1,1,0,0,1,Discharged healthy,0,0,13,0.86,False,False,True
+P0507,1,35.0,0,77.3,196.2,74.9,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,8,1.77,False,False,True
+P0508,1,90.0,1,83.3,115.3,71.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,4,0.7,False,False,True
+P0509,1,64.0,0,107.6,224.2,81.9,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,2,0.9,False,False,True
+P0510,1,55.0,1,100.7,322.4,72.1,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,2,2.43,False,False,True
+P0511,1,55.0,1,118.6,151.1,52.9,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,8,1.73,False,False,True
+P0512,1,74.0,0,83.1,445.2,76.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,0.59,False,False,True
+P0513,1,51.0,1,74.8,203.3,103.7,Routine ICU medications,0,0,0,1,1,0,Death,0,0,14,2.84,False,True,False
+P0514,1,74.0,1,103.9,371.2,88.6,Vancomycin; Furosemide,0,0,0,0,0,0,Chronic dialysis,0,0,3,1.42,True,False,False
+P0515,1,79.0,1,122.6,292.7,75.8,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,2,0.54,False,False,True
+P0516,1,87.0,0,39.1,242.6,91.3,Routine ICU medications,1,1,0,0,1,0,Death,0,0,12,0.91,False,True,False
+P0517,1,53.0,1,60.8,303.9,80.0,Routine ICU medications,0,1,0,1,1,0,Discharged healthy,0,0,3,1.86,False,False,True
+P0518,1,84.0,1,57.0,282.1,77.5,Vancomycin; Furosemide,0,1,1,0,0,0,Discharged healthy,0,0,2,0.5,False,False,True
+P0519,1,55.0,1,111.6,187.8,68.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,0.75,False,False,True
+P0520,1,66.0,0,91.9,121.4,86.3,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,4,13,1.2,False,False,True
+P0521,1,66.0,1,52.8,192.3,73.2,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,2,1.35,False,False,True
+P0522,1,58.0,0,49.9,182.8,63.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,11,1.42,False,False,True
+P0523,1,44.0,1,49.7,213.2,70.4,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,9,1.18,False,False,True
+P0524,1,57.0,1,36.9,263.4,83.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.89,False,False,True
+P0525,1,65.0,1,107.1,120.4,71.3,Unknown,1,1,0,0,0,0,Discharged healthy,0,0,3,0.93,False,False,True
+P0526,1,64.0,1,28.7,281.1,78.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.0,False,False,True
+P0527,1,36.0,1,111.8,122.4,61.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,0.84,False,False,True
+P0528,1,57.0,0,81.4,186.4,85.8,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,4,0.92,False,False,True
+P0529,1,62.0,1,82.7,233.3,63.5,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,6,1.45,False,False,True
+P0530,1,73.0,1,88.9,323.3,79.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.03,False,False,True
+P0531,1,79.0,0,123.6,132.7,59.1,Routine ICU medications,0,0,0,0,0,0,Death,0,0,10,0.53,False,True,False
+P0532,1,54.0,0,93.9,205.5,68.8,Routine ICU medications,1,0,0,1,1,0,Death,0,0,3,1.95,False,True,False
+P0533,1,83.0,1,147.0,291.6,61.1,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,10,0.96,True,False,False
+P0534,1,74.0,1,87.8,214.5,74.2,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,6,1.18,False,False,True
+P0535,1,47.0,0,88.9,173.7,77.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,1.75,False,False,True
+P0536,1,59.0,0,129.9,40.4,74.0,Vancomycin; Furosemide,0,1,1,0,0,0,Chronic dialysis,0,0,2,0.91,True,False,False
+P0537,1,79.0,0,92.7,0.0,77.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,1.47,False,False,True
+P0538,1,59.0,1,98.0,187.7,61.0,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,11,0.61,False,False,True
+P0539,1,45.0,0,41.4,305.1,74.7,Vancomycin; Furosemide,1,1,0,0,0,1,Discharged healthy,0,0,8,0.83,False,False,True
+P0540,1,90.0,0,98.2,367.0,74.7,Routine ICU medications,0,0,0,0,0,0,Death,0,0,2,0.5,False,True,False
+P0541,1,80.0,0,42.0,332.0,78.2,Routine ICU medications,0,0,0,0,0,1,Chronic dialysis,0,0,4,1.44,True,False,False
+P0542,1,65.0,0,101.5,345.4,75.7,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,4,1.05,False,False,True
+P0543,1,51.0,1,88.2,259.7,104.9,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,7,1.44,False,False,True
+P0544,1,61.0,1,77.6,267.1,85.9,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,7,0.5,False,False,True
+P0545,1,73.0,1,118.9,122.1,76.6,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,2,1.64,False,False,True
+P0546,1,51.0,1,83.1,465.1,78.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.02,False,False,True
+P0547,1,65.0,1,112.2,182.2,66.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.93,False,False,True
+P0548,1,83.0,0,102.3,240.3,76.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.97,False,False,True
+P0549,1,90.0,0,96.0,237.3,73.8,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,4,5,0.63,False,False,True
+P0550,1,81.0,0,107.6,221.0,77.7,Routine ICU medications,0,0,0,0,0,0,Death,0,0,10,0.89,False,True,False
+P0551,1,52.0,0,75.2,57.1,88.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,1.1,False,False,True
+P0552,1,28.0,0,73.8,256.3,86.2,Routine ICU medications,1,0,0,0,0,1,Death,0,0,7,0.94,False,True,False
+P0553,1,26.0,0,79.9,254.2,69.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.97,False,False,True
+P0554,1,62.0,0,79.2,339.1,83.8,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,8,1.47,True,False,False
+P0555,1,67.0,0,107.0,297.8,75.5,Routine ICU medications,0,0,0,0,0,0,Death,0,0,11,1.03,False,True,False
+P0556,1,72.0,1,72.1,364.2,71.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.52,False,False,True
+P0557,1,52.0,1,130.0,218.9,100.3,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,2,0.5,False,False,True
+P0558,1,46.0,0,103.6,114.1,81.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P0559,1,62.0,1,61.9,188.8,86.1,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,8,0.8,False,False,True
+P0560,1,56.0,1,94.4,121.4,66.5,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,3,2,1.76,False,False,True
+P0561,1,78.0,0,100.2,239.5,81.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,0.5,False,False,True
+P0562,1,62.0,1,82.8,21.2,66.0,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,6,0.69,False,False,True
+P0563,1,51.0,1,80.6,268.3,78.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.1,False,False,True
+P0564,1,52.0,1,112.6,144.2,77.3,Vancomycin; Furosemide,1,0,1,1,0,0,Discharged healthy,0,0,13,1.72,False,False,True
+P0565,1,74.0,1,114.7,218.5,67.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,0.98,False,False,True
+P0566,1,55.0,0,108.9,117.8,74.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,1.29,False,False,True
+P0567,1,32.0,0,100.8,137.7,79.7,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,0.78,False,False,True
+P0568,1,58.0,1,44.6,164.0,66.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,12,0.79,False,False,True
+P0569,1,60.0,0,80.7,186.4,91.6,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,1,2,3,1.49,False,False,True
+P0570,1,77.0,1,73.5,270.8,80.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,0.6,False,False,True
+P0571,1,42.0,0,83.8,280.0,56.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,13,0.79,False,False,True
+P0572,1,58.0,0,64.4,140.5,77.2,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,8,1.69,True,False,False
+P0573,1,59.0,1,102.7,106.5,84.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.54,False,False,True
+P0574,1,46.0,1,102.2,324.1,82.6,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,11,1.99,False,False,True
+P0575,1,32.0,1,71.8,296.9,85.5,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,8,1.88,False,False,True
+P0576,1,60.0,0,97.9,339.7,81.6,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,1,5,1.67,False,False,True
+P0577,1,77.0,0,96.8,276.3,63.0,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,7,1.54,False,False,True
+P0578,1,74.0,0,137.5,246.8,78.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.02,False,False,True
+P0579,1,72.0,1,58.9,219.6,74.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,1.08,False,False,True
+P0580,1,50.0,0,116.8,241.5,72.5,Vancomycin; Furosemide,0,0,1,0,0,0,Discharged healthy,0,0,3,0.5,False,False,True
+P0581,1,45.0,0,56.2,240.0,94.9,Routine ICU medications,1,1,1,0,0,1,Death,1,4,10,1.03,False,True,False
+P0582,1,35.0,0,52.8,87.3,74.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.81,False,False,True
+P0583,1,65.0,0,98.9,320.3,78.9,Vancomycin; Furosemide,0,1,0,0,1,0,Discharged healthy,0,0,11,0.72,False,False,True
+P0584,1,90.0,1,107.3,196.5,86.2,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,4,0.59,False,False,True
+P0585,1,71.0,1,59.6,282.9,82.3,Vancomycin; Furosemide,0,0,0,1,0,1,Discharged healthy,1,2,9,2.65,False,False,True
+P0586,1,65.0,1,90.0,280.4,66.2,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,11,1.31,False,False,True
+P0587,1,88.0,0,89.0,271.0,61.7,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,14,2.14,False,False,True
+P0588,1,69.0,0,118.8,188.6,65.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,3,1.15,False,False,True
+P0589,1,60.0,1,121.9,200.5,89.6,Vancomycin; Furosemide,1,0,0,1,0,0,Discharged healthy,0,0,8,2.12,False,False,True
+P0590,1,60.0,0,66.0,195.8,74.0,Vancomycin; Furosemide,1,0,0,0,0,1,Chronic dialysis,0,0,8,0.84,True,False,False
+P0591,1,50.0,1,119.6,217.4,86.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,14,0.9,False,False,True
+P0592,1,72.0,1,101.2,298.3,81.5,Vancomycin; Furosemide,0,0,0,0,0,1,Discharged healthy,1,1,9,1.07,False,False,True
+P0593,1,35.0,0,105.5,172.3,62.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,0.77,False,False,True
+P0594,1,54.0,0,95.8,428.7,83.9,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,5,1.43,False,False,True
+P0595,1,78.0,0,37.9,204.7,83.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.5,False,False,True
+P0596,1,71.0,1,71.7,242.2,79.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.1,False,False,True
+P0597,1,62.0,1,53.2,375.4,87.7,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,2,0.8,False,False,True
+P0598,1,56.0,0,65.1,0.0,57.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,0.75,False,False,True
+P0599,1,40.0,1,45.6,175.7,81.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.46,False,False,True
+P0600,1,74.0,1,90.5,123.8,76.8,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,11,0.5,False,False,True
+P0601,1,84.0,1,81.7,261.7,65.4,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,0,0,10,1.29,False,False,True
+P0602,1,28.0,0,95.4,333.2,89.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.09,False,False,True
+P0603,1,57.0,0,91.3,289.0,77.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,12,1.01,False,False,True
+P0604,1,48.0,1,89.8,158.4,77.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.38,False,False,True
+P0605,1,60.0,1,84.0,385.3,82.4,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,6,0.98,False,False,True
+P0606,1,42.0,1,76.3,345.4,71.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,3,0.5,False,False,True
+P0607,1,40.0,1,82.7,260.2,78.5,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,1.07,False,False,True
+P0608,1,40.0,1,122.7,125.9,88.0,Vancomycin; Furosemide,1,0,1,0,0,0,Discharged healthy,0,0,4,1.01,False,False,True
+P0609,1,59.0,1,109.0,333.9,79.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.06,False,False,True
+P0610,1,41.0,1,82.0,375.9,74.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,1.03,False,False,True
+P0611,1,90.0,1,158.05,106.8,94.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,0.99,False,False,True
+P0612,1,62.0,0,72.7,323.8,92.7,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,5,0.89,False,False,True
+P0613,1,66.0,0,107.8,155.4,84.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.93,False,False,True
+P0614,1,69.0,0,101.9,227.0,82.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.31,False,False,True
+P0615,1,35.0,0,82.8,341.9,68.6,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,1.3,False,False,True
+P0616,1,60.0,0,143.4,326.0,84.4,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,11,0.61,False,False,True
+P0617,1,79.0,1,71.7,175.2,78.1,Routine ICU medications,1,0,0,0,1,0,Chronic dialysis,0,0,14,0.57,True,False,False
+P0618,1,30.0,0,95.5,27.0,78.1,Routine ICU medications,1,1,1,0,0,0,Chronic dialysis,0,0,5,0.87,True,False,False
+P0619,1,42.0,1,116.3,337.6,76.6,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,10,1.61,False,False,True
+P0620,1,71.0,1,94.3,341.7,75.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.21,False,False,True
+P0621,1,76.0,0,93.9,212.2,58.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,14,1.12,False,False,True
+P0622,1,74.0,1,130.1,243.5,75.5,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,1,3,4,1.94,False,False,True
+P0623,1,67.0,0,72.3,33.1,69.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,1.86,False,False,True
+P0624,1,67.0,0,79.5,335.1,71.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P0625,1,90.0,1,130.6,272.5,81.4,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,1,1,11,1.4,False,False,True
+P0626,1,39.0,1,43.4,62.0,85.5,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,9,1.59,False,False,True
+P0627,1,67.0,0,93.8,167.2,83.2,Routine ICU medications,1,0,0,1,0,0,Chronic dialysis,0,0,2,1.58,True,False,False
+P0628,1,54.0,0,72.0,106.5,82.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P0629,1,89.0,1,85.5,131.3,72.5,Unknown,0,1,0,1,1,1,Discharged healthy,0,0,8,1.58,False,False,True
+P0630,1,39.0,0,131.4,79.5,80.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.06,False,False,True
+P0631,1,68.0,1,68.9,235.7,77.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.5,False,False,True
+P0632,1,42.0,1,97.7,179.9,67.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.31,False,False,True
+P0633,1,81.0,0,101.5,215.5,85.6,Routine ICU medications,0,0,0,0,0,0,Death,0,0,14,0.75,False,True,False
+P0634,1,58.0,1,83.6,79.6,82.1,Routine ICU medications,0,0,0,1,0,0,Death,0,0,7,1.8,False,True,False
+P0635,1,66.0,0,92.4,199.1,76.4,Vancomycin; Furosemide,1,1,0,0,0,0,Discharged healthy,0,0,8,1.03,False,False,True
+P0636,1,59.0,1,81.6,185.9,84.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,1.18,False,False,True
+P0637,1,61.0,1,27.9,346.1,64.6,Routine ICU medications,1,0,1,0,0,1,Discharged healthy,1,4,12,0.69,False,False,True
+P0638,1,67.0,0,67.2,130.8,84.5,Vancomycin; Furosemide,0,0,0,0,1,0,Discharged healthy,0,0,12,1.53,False,False,True
+P0639,1,76.0,1,53.8,273.7,76.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,2,1.0,False,False,True
+P0640,1,73.0,0,102.5,260.1,85.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,0.68,False,False,True
+P0641,1,67.0,1,14.5,78.6,61.5,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,8,0.54,False,False,True
+P0642,1,65.0,1,82.3,256.1,76.1,Routine ICU medications,0,1,0,0,1,0,Death,0,0,14,1.2,False,True,False
+P0643,1,68.0,0,75.0,392.9,76.8,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,1,13,0.95,False,False,True
+P0644,1,75.0,0,100.5,114.6,62.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.1,False,False,True
+P0645,1,83.0,1,64.1,149.2,85.2,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,9,1.84,False,False,True
+P0646,1,31.0,1,128.5,259.2,60.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,12,0.67,False,False,True
+P0647,1,60.0,0,79.7,222.0,72.4,Routine ICU medications,0,0,0,0,1,0,Death,0,0,13,1.02,False,True,False
+P0648,1,66.0,1,118.3,220.2,85.6,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,4,2.46,False,False,True
+P0649,1,66.0,1,63.3,333.7,88.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.5,False,False,True
+P0650,1,81.0,1,52.2,52.0,75.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,1.14,False,False,True
+P0651,1,51.0,1,39.4,108.4,58.1,Vancomycin; Furosemide,0,1,0,1,0,0,Discharged healthy,0,0,12,1.48,False,False,True
+P0652,1,64.0,0,103.2,216.2,85.5,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,13,1.9,False,False,True
+P0653,1,80.0,1,111.1,286.8,80.5,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,13,0.91,False,False,True
+P0654,1,66.0,0,78.2,239.1,82.6,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,7,2.16,False,False,True
+P0655,1,71.0,1,78.9,218.0,71.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.1,False,False,True
+P0656,1,75.0,1,107.2,216.0,65.1,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,13,0.67,False,False,True
+P0657,1,68.0,0,52.8,143.7,80.9,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,0.77,False,False,True
+P0658,1,56.0,1,88.2,287.5,74.7,Routine ICU medications,1,1,0,0,0,1,Death,0,0,7,0.5,False,True,False
+P0659,1,53.0,1,107.1,178.0,54.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.62,False,False,True
+P0660,1,71.0,1,80.6,320.2,81.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,4,0.67,False,False,True
+P0661,1,31.0,0,106.4,271.4,82.5,Vancomycin; Furosemide,1,1,0,0,0,0,Discharged healthy,0,0,3,0.78,False,False,True
+P0662,1,50.0,0,70.7,85.9,55.6,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,2,0.94,False,False,True
+P0663,1,74.0,0,81.2,41.8,74.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.78,False,False,True
+P0664,1,53.0,1,66.6,64.0,94.0,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,2,1.11,False,False,True
+P0665,1,51.0,1,75.3,195.4,88.3,Vancomycin; Furosemide,0,0,1,0,1,0,Discharged healthy,0,0,7,0.99,False,False,True
+P0666,1,70.0,1,151.1,192.9,74.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,0.76,False,False,True
+P0667,1,47.0,1,67.4,422.6,74.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,0.89,False,False,True
+P0668,1,74.0,0,69.7,310.5,80.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.65,False,False,True
+P0669,1,45.0,1,77.4,212.9,92.9,Routine ICU medications,0,0,0,1,1,0,Death,0,0,13,1.78,False,True,False
+P0670,1,89.0,1,71.9,145.3,62.9,Unknown,1,0,0,0,0,1,Discharged healthy,0,0,7,1.23,False,False,True
+P0671,1,73.0,1,99.8,125.6,85.3,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P0672,1,53.0,1,100.7,255.0,78.6,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,14,1.32,False,False,True
+P0673,1,35.0,0,73.0,345.6,60.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,1.25,False,False,True
+P0674,1,65.0,0,119.3,138.5,70.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,1.28,False,False,True
+P0675,1,39.0,1,100.0,170.3,69.6,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,6,1.34,False,False,True
+P0676,1,53.0,1,68.6,288.5,89.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,1.13,False,False,True
+P0677,1,60.0,1,56.9,162.3,70.2,Routine ICU medications,0,0,0,0,0,0,Death,0,0,11,0.91,False,True,False
+P0678,1,70.0,1,59.9,23.6,83.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,1.29,False,False,True
+P0679,1,62.0,0,114.2,297.5,65.6,Routine ICU medications,0,0,0,1,0,1,Chronic dialysis,0,0,4,2.31,True,False,False
+P0680,1,90.0,1,44.2,75.6,88.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,0.78,False,False,True
+P0681,1,47.0,0,67.7,103.2,74.8,Unknown,0,0,0,0,0,0,Death,0,0,10,0.91,False,True,False
+P0682,1,66.0,0,73.1,116.3,96.1,Routine ICU medications,0,0,0,0,0,1,Death,1,3,4,0.97,False,True,False
+P0683,1,56.0,1,75.5,235.9,84.6,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,1.0,False,False,True
+P0684,1,64.0,0,106.6,228.0,76.6,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,8,1.84,False,False,True
+P0685,1,66.0,1,80.4,174.5,81.9,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,5,1.89,False,False,True
+P0686,1,54.0,1,97.4,372.4,81.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.35,False,False,True
+P0687,1,82.0,0,110.9,208.7,95.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.32,False,False,True
+P0688,1,77.0,1,80.2,306.2,93.2,Routine ICU medications,0,0,0,0,0,0,Death,0,0,13,1.36,False,True,False
+P0689,1,86.0,0,63.8,326.2,81.4,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,13,1.61,False,False,True
+P0690,1,59.0,0,107.6,344.7,70.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,9,1.55,False,False,True
+P0691,1,56.0,1,80.7,200.2,89.3,Unknown,0,1,0,0,0,0,Chronic dialysis,0,0,11,0.59,True,False,False
+P0692,1,53.0,1,43.9,272.5,83.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.12,False,False,True
+P0693,1,45.0,0,97.0,213.8,74.9,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,8,1.63,True,False,False
+P0694,1,44.0,0,59.7,250.0,68.4,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,0.66,False,False,True
+P0695,1,82.0,1,62.4,356.9,76.8,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,12,1.29,False,False,True
+P0696,1,55.0,0,66.9,277.6,56.8,Vancomycin; Furosemide,0,1,0,0,0,0,Chronic dialysis,0,0,11,0.5,True,False,False
+P0697,1,42.0,1,45.9,211.6,81.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.98,False,False,True
+P0698,1,90.0,0,144.0,67.6,73.0,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,7,0.87,False,False,True
+P0699,1,83.0,0,83.2,418.4,81.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.98,False,False,True
+P0700,1,67.0,0,120.1,347.1,67.0,Routine ICU medications,1,1,1,0,0,1,Discharged healthy,1,2,9,0.74,False,False,True
+P0701,1,35.0,0,73.6,242.5,89.4,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,5,1.12,False,False,True
+P0702,1,78.0,0,97.5,58.2,80.0,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,12,0.69,False,False,True
+P0703,1,50.0,1,61.2,197.4,84.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,1.21,False,False,True
+P0704,1,57.0,0,83.1,217.1,83.1,Routine ICU medications,0,1,0,0,0,0,Death,0,0,5,0.85,False,True,False
+P0705,1,35.0,1,134.0,275.3,82.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,1.56,False,False,True
+P0706,1,54.0,0,77.9,96.2,88.8,Routine ICU medications,1,0,0,0,1,0,Discharged healthy,0,0,11,0.5,False,False,True
+P0707,1,79.0,0,124.0,188.6,86.1,Vancomycin; Furosemide,0,0,0,0,0,1,Discharged healthy,0,0,11,1.74,False,False,True
+P0708,1,36.0,0,47.9,274.1,72.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,1.18,False,False,True
+P0709,1,73.0,1,63.5,242.2,86.2,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,14,0.68,False,False,True
+P0710,1,78.0,1,91.9,153.7,64.5,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,11,0.84,False,False,True
+P0711,1,52.0,0,112.0,170.1,62.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.52,False,False,True
+P0712,1,76.0,0,86.3,183.4,81.6,Vancomycin; Furosemide,0,0,0,0,1,0,Discharged healthy,0,0,12,0.56,False,False,True
+P0713,1,52.0,1,53.5,203.3,68.0,Routine ICU medications,0,0,0,0,1,1,Discharged healthy,0,0,3,0.84,False,False,True
+P0714,1,69.0,0,61.3,255.1,68.1,Routine ICU medications,0,0,0,0,0,0,Death,0,0,12,0.8,False,True,False
+P0715,1,52.0,0,114.6,290.1,66.3,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,0.96,False,False,True
+P0716,1,72.0,1,113.7,219.1,72.0,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,7,1.92,False,False,True
+P0717,1,56.0,0,100.4,290.0,79.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,1.02,False,False,True
+P0718,1,67.0,1,87.1,227.4,82.0,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,11,1.06,False,False,True
+P0719,1,55.0,1,51.9,219.1,78.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,0.56,False,False,True
+P0720,1,66.0,1,74.6,98.2,94.0,Routine ICU medications,1,0,0,1,0,1,Death,0,0,10,1.85,False,True,False
+P0721,1,36.0,0,97.3,157.3,80.6,Routine ICU medications,1,1,1,0,0,1,Death,1,4,8,0.9,False,True,False
+P0722,1,40.0,1,58.0,332.6,82.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,1.53,False,False,True
+P0723,1,81.0,0,51.5,280.9,90.0,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,8,1.17,False,False,True
+P0724,1,48.0,0,86.0,95.2,75.5,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,11,1.33,False,False,True
+P0725,1,46.0,1,91.7,201.3,85.6,Unknown,1,1,0,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P0726,1,77.0,0,78.1,207.4,80.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,0.99,False,False,True
+P0727,1,81.0,1,106.2,199.6,84.6,Vancomycin; Furosemide,1,0,0,1,0,1,Discharged healthy,0,0,12,1.13,False,False,True
+P0728,1,75.0,1,62.7,225.1,64.5,Unknown,0,0,0,1,0,0,Discharged healthy,0,0,9,1.61,False,False,True
+P0729,1,69.0,0,62.5,283.8,79.0,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,4,0.65,False,False,True
+P0730,1,50.0,1,65.7,175.4,73.1,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,5,1.4,False,False,True
+P0731,1,55.0,1,48.3,307.4,69.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,0.63,False,False,True
+P0732,1,41.0,0,91.3,401.2,87.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.2,False,False,True
+P0733,1,61.0,1,93.0,101.5,77.2,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,1,2,0.78,False,False,True
+P0734,1,77.0,0,89.6,107.3,70.3,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,10,0.91,False,False,True
+P0735,1,32.0,0,41.1,181.0,73.1,Vancomycin; Furosemide,0,0,1,0,0,0,Discharged healthy,0,0,13,0.5,False,False,True
+P0736,1,39.0,1,90.2,294.4,71.6,Routine ICU medications,0,0,0,0,1,1,Discharged healthy,0,0,6,1.01,False,False,True
+P0737,1,47.0,0,90.8,230.5,91.9,Routine ICU medications,1,0,1,1,0,0,Discharged healthy,0,0,7,1.8,False,False,True
+P0738,1,51.0,0,74.8,198.9,69.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.93,False,False,True
+P0739,1,50.0,1,72.2,66.3,65.5,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,11,1.27,False,False,True
+P0740,1,73.0,0,122.1,182.1,99.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.72,False,False,True
+P0741,1,61.0,1,104.6,208.8,81.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,1.07,False,False,True
+P0742,1,90.0,0,54.9,202.1,78.7,Routine ICU medications,0,1,0,0,1,1,Death,1,2,12,0.86,False,True,False
+P0743,1,90.0,1,110.4,307.1,88.9,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,1.47,False,False,True
+P0744,1,84.0,1,112.5,311.9,91.0,Vancomycin; Furosemide,0,0,0,1,0,1,Discharged healthy,0,0,5,2.22,False,False,True
+P0745,1,48.0,1,109.9,299.5,70.0,Routine ICU medications,1,1,1,1,0,1,Discharged healthy,1,2,7,1.04,False,False,True
+P0746,1,44.0,1,70.4,309.7,60.1,Routine ICU medications,1,0,1,0,1,1,Death,0,0,11,1.01,False,True,False
+P0747,1,53.0,1,86.6,167.7,58.4,Routine ICU medications,0,0,0,1,0,0,Death,0,0,2,1.5,False,True,False
+P0748,1,53.0,0,115.5,60.9,79.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,1.11,False,False,True
+P0749,1,83.0,0,107.9,305.0,85.5,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,7,1.95,False,False,True
+P0750,1,68.0,0,121.8,135.9,60.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.76,False,False,True
+P0751,1,63.0,1,41.3,145.4,77.3,Routine ICU medications,0,1,0,0,0,0,Death,0,0,9,1.31,False,True,False
+P0752,1,70.0,1,89.8,99.8,72.0,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,11,1.3,True,False,False
+P0753,1,55.0,1,107.1,93.7,75.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,11,0.7,False,False,True
+P0754,1,53.0,1,61.0,293.5,76.1,Routine ICU medications,1,1,1,1,0,1,Discharged healthy,0,0,7,1.21,False,False,True
+P0755,1,25.0,1,32.5,81.6,91.0,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0756,1,56.0,1,131.8,221.7,81.5,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,4,0.85,False,False,True
+P0757,1,45.0,0,86.9,241.8,84.6,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,9,0.86,False,False,True
+P0758,1,59.0,1,107.0,116.6,85.3,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,0.74,False,False,True
+P0759,1,70.0,1,40.1,118.7,76.2,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,3,9,1.32,False,False,True
+P0760,1,60.0,0,112.6,240.9,89.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.1,False,False,True
+P0761,1,68.0,1,54.4,137.6,68.7,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,9,1.4,False,False,True
+P0762,1,40.0,0,109.6,360.8,89.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.15,False,False,True
+P0763,1,58.0,0,84.9,175.6,79.1,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,8,1.22,False,False,True
+P0764,1,84.0,0,53.0,274.5,72.1,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,1,1,13,2.03,False,False,True
+P0765,1,51.0,0,78.6,132.3,80.9,Routine ICU medications,1,1,0,0,0,1,Chronic dialysis,1,4,9,1.5,True,False,False
+P0766,1,67.0,1,84.6,238.1,85.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,1.8,False,False,True
+P0767,1,59.0,1,51.8,362.3,73.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.75,False,False,True
+P0768,1,32.0,0,73.4,157.2,72.0,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,2,1.56,False,False,True
+P0769,1,63.0,1,88.1,154.7,86.9,Vancomycin; Furosemide,0,1,0,0,0,1,Chronic dialysis,0,0,2,0.5,True,False,False
+P0770,1,54.0,1,70.8,233.9,66.8,Routine ICU medications,0,1,1,1,0,1,Discharged healthy,0,0,7,1.67,False,False,True
+P0771,1,59.0,0,137.4,139.9,50.0,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,3,1.39,False,False,True
+P0772,1,68.0,0,91.1,245.4,75.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,0.88,False,False,True
+P0773,1,54.0,0,127.1,132.2,94.3,Routine ICU medications,1,0,1,1,0,0,Discharged healthy,0,0,13,2.09,False,False,True
+P0774,1,67.0,0,33.8,28.2,82.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,1.41,False,False,True
+P0775,1,58.0,1,94.1,178.3,73.8,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,1,3,13,1.29,False,False,True
+P0776,1,80.0,0,103.5,434.5,69.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.81,False,False,True
+P0777,1,90.0,1,80.5,146.3,72.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.53,False,False,True
+P0778,1,36.0,1,97.6,276.9,79.0,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,2,0.7,False,False,True
+P0779,1,66.0,0,81.1,329.2,60.1,Vancomycin; Furosemide,1,0,0,1,0,1,Chronic dialysis,0,0,13,1.55,True,False,False
+P0780,1,77.0,0,91.2,345.9,79.9,Vancomycin; Furosemide,1,0,0,0,1,0,Discharged healthy,0,0,10,1.39,False,False,True
+P0781,1,74.0,1,88.5,249.0,91.7,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,2,2.26,False,False,True
+P0782,1,57.0,1,61.3,288.2,77.5,Routine ICU medications,0,1,1,0,0,0,Death,0,0,9,0.53,False,True,False
+P0783,1,65.0,1,26.5,345.7,83.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,0.94,False,False,True
+P0784,1,51.0,0,89.8,0.0,83.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,14,1.23,False,False,True
+P0785,1,57.0,0,61.2,268.1,86.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,0.96,False,False,True
+P0786,1,61.0,1,121.0,247.2,68.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.96,False,False,True
+P0787,1,90.0,0,58.7,166.6,60.9,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,3,8,1.11,False,False,True
+P0788,1,57.0,1,42.7,176.1,58.7,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,10,1.57,False,False,True
+P0789,1,58.0,1,118.8,136.6,66.3,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,3,1.02,True,False,False
+P0790,1,57.0,1,36.3,223.3,100.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,14,0.8,False,False,True
+P0791,1,78.0,1,124.1,336.5,64.8,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,3,1.74,False,False,True
+P0792,1,39.0,1,52.1,289.1,61.8,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,5,1.24,False,False,True
+P0793,1,41.0,0,82.0,36.8,76.7,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,11,0.69,False,False,True
+P0794,1,90.0,1,96.6,350.9,77.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.76,False,False,True
+P0795,1,90.0,1,50.9,270.0,87.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,0.71,False,False,True
+P0796,1,66.0,1,78.4,234.3,70.2,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,10,1.29,False,False,True
+P0797,1,50.0,1,101.6,119.9,78.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.11,False,False,True
+P0798,1,63.0,0,80.7,88.7,69.1,Vancomycin; Furosemide,0,1,0,1,0,1,Death,1,3,6,1.58,False,True,False
+P0799,1,90.0,0,77.9,157.9,71.4,Routine ICU medications,0,0,0,1,1,0,Discharged healthy,0,0,7,2.13,False,False,True
+P0800,1,68.0,1,84.0,105.0,74.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.04,False,False,True
+P0801,1,62.0,1,108.9,306.5,87.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,1.79,False,False,True
+P0802,1,54.0,1,121.4,273.9,72.0,Vancomycin; Furosemide,1,1,0,0,0,1,Discharged healthy,0,0,10,1.48,False,False,True
+P0803,1,46.0,0,85.1,336.2,97.9,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,14,0.95,False,False,True
+P0804,1,40.0,1,115.8,320.7,69.8,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,14,0.98,False,False,True
+P0805,1,49.0,0,81.3,268.3,83.5,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,13,1.0,False,False,True
+P0806,1,70.0,0,88.7,354.2,94.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,0.78,False,False,True
+P0807,1,44.0,0,66.0,370.6,90.5,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,5,0.5,False,False,True
+P0808,1,50.0,1,76.8,226.9,79.6,Routine ICU medications,0,0,0,1,0,0,Death,0,0,10,2.14,False,True,False
+P0809,1,47.0,0,107.0,186.0,69.0,Vancomycin; Furosemide,0,1,1,0,1,1,Discharged healthy,0,0,2,1.1,False,False,True
+P0810,1,65.0,0,126.3,46.9,103.2,Routine ICU medications,1,1,0,1,0,1,Death,0,0,12,1.86,False,True,False
+P0811,1,64.0,1,89.2,189.4,83.3,Routine ICU medications,1,0,0,1,0,0,Chronic dialysis,0,0,12,1.87,True,False,False
+P0812,1,90.0,0,87.6,226.6,96.0,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,10,2.11,False,False,True
+P0813,1,49.0,1,90.3,358.1,79.3,Vancomycin; Furosemide,0,1,1,0,0,0,Discharged healthy,0,0,3,1.07,False,False,True
+P0814,1,90.0,1,9.9,199.1,77.2,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,14,1.56,False,False,True
+P0815,1,58.0,0,39.5,465.1,90.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,1.23,False,False,True
+P0816,1,84.0,0,119.3,231.2,95.1,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,3,12,1.02,False,False,True
+P0817,1,83.0,0,52.7,112.0,77.2,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,0,0,8,1.12,False,False,True
+P0818,1,46.0,1,58.8,148.5,76.4,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,12,1.24,False,False,True
+P0819,1,68.0,1,102.3,203.3,73.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,2,1.65,False,False,True
+P0820,1,90.0,0,123.3,424.6,69.6,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,13,1.08,True,False,False
+P0821,1,63.0,0,121.8,285.6,71.7,Routine ICU medications,1,0,0,1,0,0,Chronic dialysis,0,0,14,1.32,True,False,False
+P0822,1,86.0,0,84.0,97.9,67.2,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,11,1.33,False,False,True
+P0823,1,83.0,1,59.2,182.0,72.2,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,11,1.03,True,False,False
+P0824,1,58.0,1,69.3,32.6,104.9,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,6,2.08,False,False,True
+P0825,1,74.0,1,98.2,278.4,82.7,Unknown,0,1,0,0,0,1,Discharged healthy,1,2,8,0.54,False,False,True
+P0826,1,78.0,0,123.4,249.2,75.1,Routine ICU medications,0,0,0,0,1,1,Discharged healthy,1,2,13,1.09,False,False,True
+P0827,1,60.0,1,65.9,225.1,73.6,Routine ICU medications,0,0,0,1,0,0,Chronic dialysis,0,0,10,1.87,True,False,False
+P0828,1,90.0,0,112.0,145.0,75.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.58,False,False,True
+P0829,1,54.0,1,74.0,0.0,80.7,Routine ICU medications,1,0,0,1,0,1,Discharged healthy,1,1,3,1.64,False,False,True
+P0830,1,64.0,0,37.9,213.2,60.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P0831,1,66.0,1,99.1,226.0,69.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.55,False,False,True
+P0832,1,64.0,1,125.4,214.8,65.5,Routine ICU medications,1,0,0,0,1,0,Chronic dialysis,0,0,7,1.36,True,False,False
+P0833,1,88.0,0,76.3,299.7,65.0,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,9,0.59,False,False,True
+P0834,1,87.0,1,72.4,380.7,61.0,Routine ICU medications,0,0,1,0,0,0,Death,0,0,8,1.04,False,True,False
+P0835,1,35.0,1,95.4,333.3,69.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.1,False,False,True
+P0836,1,63.0,1,52.0,128.7,87.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,1.21,False,False,True
+P0837,1,82.0,1,92.3,122.4,86.0,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,5,1.19,False,False,True
+P0838,1,61.0,0,72.5,270.8,82.6,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,3,1.01,False,False,True
+P0839,1,82.0,0,117.8,240.6,85.2,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,11,0.5,False,False,True
+P0840,1,74.0,1,69.2,295.6,62.7,Routine ICU medications,0,0,0,1,0,0,Death,0,0,8,2.11,False,True,False
+P0841,1,44.0,0,94.1,184.8,59.5,Routine ICU medications,0,0,0,0,1,0,Chronic dialysis,0,0,3,0.89,True,False,False
+P0842,1,53.0,0,104.2,250.3,76.8,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,10,0.8,False,False,True
+P0843,1,39.0,1,98.8,78.8,72.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.63,False,False,True
+P0844,1,90.0,0,78.6,131.9,84.8,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,12,0.64,False,False,True
+P0845,1,75.0,0,78.4,0.0,64.3,Vancomycin; Furosemide,1,1,0,0,0,0,Discharged healthy,0,0,10,0.87,False,False,True
+P0846,1,52.0,1,54.0,203.5,69.2,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,6,0.73,False,False,True
+P0847,1,65.0,1,37.3,186.1,78.2,Routine ICU medications,1,0,0,0,0,1,Chronic dialysis,0,0,14,0.87,True,False,False
+P0848,1,59.0,0,105.7,199.1,61.1,Routine ICU medications,1,0,0,0,0,0,Death,0,0,5,0.8,False,True,False
+P0849,1,57.0,0,120.8,465.0,70.8,Routine ICU medications,1,1,1,0,1,1,Discharged healthy,0,0,8,0.59,False,False,True
+P0850,1,55.0,0,68.4,139.3,80.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P0851,1,74.0,0,71.8,201.4,81.2,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,2,11,0.92,False,False,True
+P0852,1,54.0,1,83.6,323.7,85.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.61,False,False,True
+P0853,1,58.0,0,157.7,146.4,97.0,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,2,1.69,False,False,True
+P0854,1,90.0,1,107.9,36.1,96.6,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,7,1.49,False,False,True
+P0855,1,76.0,0,139.0,183.1,65.1,Routine ICU medications,0,1,1,0,1,1,Discharged healthy,1,4,14,1.19,False,False,True
+P0856,1,55.0,0,78.8,75.9,75.6,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,3,0.86,False,False,True
+P0857,1,88.0,0,95.8,64.1,95.2,Routine ICU medications,0,0,0,0,1,0,Death,0,0,6,1.4,False,True,False
+P0858,1,56.0,0,78.6,156.4,81.4,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,4,6,1.37,False,False,True
+P0859,1,45.0,0,81.9,93.2,69.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.64,False,False,True
+P0860,1,29.0,0,62.1,292.5,85.2,Routine ICU medications,0,1,1,0,1,1,Discharged healthy,1,2,14,1.16,False,False,True
+P0861,1,42.0,1,103.1,249.8,77.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,1.08,False,False,True
+P0862,1,48.0,1,51.4,261.3,71.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,0.84,False,False,True
+P0863,1,43.0,0,38.5,187.2,75.1,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,8,0.92,False,False,True
+P0864,1,59.0,0,115.9,161.2,76.6,Routine ICU medications,1,0,0,0,0,0,Death,0,0,12,1.01,False,True,False
+P0865,1,42.0,1,69.5,238.7,72.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.17,False,False,True
+P0866,1,33.0,0,107.9,228.4,78.2,Routine ICU medications,1,0,0,0,0,1,Death,1,1,5,0.58,False,True,False
+P0867,1,76.0,1,79.9,257.4,93.3,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,7,0.8,False,False,True
+P0868,1,64.0,1,67.8,250.6,89.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.11,False,False,True
+P0869,1,27.0,1,51.8,305.2,72.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,0.79,False,False,True
+P0870,1,39.0,1,36.7,334.7,64.0,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,5,0.5,False,False,True
+P0871,1,90.0,1,100.3,125.3,79.6,Unknown,1,0,0,0,0,0,Death,0,0,12,1.09,False,True,False
+P0872,1,51.0,1,115.0,81.8,83.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,1.08,False,False,True
+P0873,1,52.0,0,75.7,183.1,67.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.94,False,False,True
+P0874,1,90.0,0,59.3,152.2,66.8,Unknown,0,1,1,0,0,0,Death,0,0,9,0.9,False,True,False
+P0875,1,83.0,0,49.9,127.8,68.3,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,1,3,3,1.03,False,False,True
+P0876,1,35.0,1,73.4,282.3,65.4,Vancomycin; Furosemide,0,1,0,1,0,1,Discharged healthy,0,0,6,1.75,False,False,True
+P0877,1,72.0,1,67.5,245.4,82.3,Unknown,0,0,0,0,0,0,Discharged healthy,0,0,9,1.02,False,False,True
+P0878,1,54.0,0,34.4,190.8,83.5,Routine ICU medications,0,0,0,0,0,0,Death,0,0,14,0.5,False,True,False
+P0879,1,53.0,0,122.5,228.9,82.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.17,False,False,True
+P0880,1,83.0,0,126.6,192.1,67.1,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,9,0.71,False,False,True
+P0881,1,52.0,0,62.9,180.7,60.8,Routine ICU medications,0,1,0,0,1,0,Chronic dialysis,0,0,8,0.5,True,False,False
+P0882,1,54.0,0,52.3,323.5,53.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.96,False,False,True
+P0883,1,71.0,0,112.2,241.7,83.3,Routine ICU medications,0,0,1,1,1,0,Discharged healthy,0,0,12,1.05,False,False,True
+P0884,1,49.0,1,69.9,331.2,91.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.22,False,False,True
+P0885,1,87.0,1,78.1,78.1,89.6,Routine ICU medications,1,1,1,0,0,1,Discharged healthy,0,0,4,1.63,False,False,True
+P0886,1,60.0,0,96.7,283.6,56.1,Routine ICU medications,0,0,0,0,0,0,Death,0,0,6,0.55,False,True,False
+P0887,1,90.0,1,99.4,240.1,78.4,Routine ICU medications,0,0,0,1,0,1,Death,0,0,2,1.79,False,True,False
+P0888,1,62.0,1,72.7,86.8,91.7,Routine ICU medications,0,1,1,1,0,1,Death,0,0,11,1.9,False,True,False
+P0889,1,61.0,0,67.1,433.6,100.4,Vancomycin; Furosemide,0,0,0,0,0,1,Discharged healthy,0,0,13,0.5,False,False,True
+P0890,1,57.0,0,90.0,252.6,86.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,1.19,False,False,True
+P0891,1,51.0,1,76.0,135.4,66.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,1.24,False,False,True
+P0892,1,51.0,0,28.1,261.2,86.6,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,11,0.86,False,False,True
+P0893,1,68.0,1,93.2,209.7,73.1,Routine ICU medications,1,1,0,0,1,1,Discharged healthy,1,3,14,1.15,False,False,True
+P0894,1,51.0,1,109.1,189.6,64.7,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,14,0.86,True,False,False
+P0895,1,46.0,0,126.4,118.1,81.3,Routine ICU medications,0,1,1,0,0,1,Death,1,4,7,0.84,False,True,False
+P0896,1,64.0,1,140.7,344.6,69.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.16,False,False,True
+P0897,1,61.0,0,96.8,182.5,80.8,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,2,0.74,False,False,True
+P0898,1,73.0,0,77.7,404.3,64.7,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,9,1.9,False,False,True
+P0899,1,89.0,0,111.4,264.0,96.9,Routine ICU medications,0,1,0,0,0,0,Death,0,0,14,1.03,False,True,False
+P0900,1,68.0,1,69.4,239.7,70.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.67,False,False,True
+P0901,1,83.0,1,82.7,198.1,71.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.57,False,False,True
+P0902,1,66.0,1,95.5,63.1,80.0,Routine ICU medications,0,1,1,1,0,1,Discharged healthy,0,0,8,2.0,False,False,True
+P0903,1,50.0,1,94.2,233.5,71.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,1.34,False,False,True
+P0904,1,76.0,0,97.4,117.0,78.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P0905,1,64.0,0,90.8,123.5,91.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P0906,1,45.0,0,85.2,312.6,83.8,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,1.0,False,False,True
+P0907,1,73.0,0,88.3,175.1,80.4,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,3,4,1.49,False,False,True
+P0908,1,75.0,0,105.3,329.5,75.4,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,3,1.92,False,False,True
+P0909,1,46.0,0,73.2,114.1,74.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.69,False,False,True
+P0910,1,27.0,1,67.6,265.5,57.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.87,False,False,True
+P0911,1,84.0,1,85.7,222.1,72.7,Vancomycin; Furosemide,0,0,0,1,0,1,Discharged healthy,0,0,6,1.92,False,False,True
+P0912,1,72.0,0,83.8,431.1,82.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.11,False,False,True
+P0913,1,61.0,0,87.6,123.7,75.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P0914,1,63.0,0,67.0,183.3,78.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.17,False,False,True
+P0915,1,59.0,0,63.7,205.2,75.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,1.11,False,False,True
+P0916,1,77.0,1,77.4,232.3,87.2,Vancomycin; Furosemide,1,0,0,1,0,0,Death,0,0,3,1.74,False,True,False
+P0917,1,63.0,1,75.4,229.3,77.8,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,1,1,9,1.32,False,False,True
+P0918,1,89.0,0,132.7,235.6,76.9,Routine ICU medications,0,0,0,1,0,1,Chronic dialysis,1,2,14,2.04,True,False,False
+P0919,1,50.0,0,68.5,249.1,94.8,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,11,1.72,False,False,True
+P0920,1,39.0,0,34.2,430.0,89.0,Routine ICU medications,1,1,0,1,0,1,Discharged healthy,1,3,13,1.91,False,False,True
+P0921,1,47.0,0,109.3,174.9,91.4,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,1,4,8,1.26,False,False,True
+P0922,1,90.0,0,86.0,275.7,74.5,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,14,0.87,False,False,True
+P0923,1,64.0,0,108.8,187.4,69.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.96,False,False,True
+P0924,1,58.0,0,55.9,224.3,94.0,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,5,0.5,False,False,True
+P0925,1,39.0,0,72.7,229.4,69.8,Routine ICU medications,1,0,0,0,1,0,Discharged healthy,0,0,6,1.05,False,False,True
+P0926,1,51.0,1,65.6,247.2,75.4,Routine ICU medications,1,0,0,1,0,1,Discharged healthy,1,2,2,1.72,False,False,True
+P0927,1,90.0,0,66.4,305.7,97.0,Routine ICU medications,0,0,0,0,0,1,Death,0,0,4,0.86,False,True,False
+P0928,1,56.0,0,105.6,389.3,70.8,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,11,1.12,False,False,True
+P0929,1,55.0,1,90.3,230.8,78.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,13,1.05,False,False,True
+P0930,1,71.0,1,53.5,63.1,77.6,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,11,0.94,False,False,True
+P0931,1,84.0,0,83.8,188.4,79.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,1.0,False,False,True
+P0932,1,54.0,1,84.8,193.6,79.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,13,0.68,False,False,True
+P0933,1,80.0,0,77.4,253.0,83.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.39,False,False,True
+P0934,1,27.0,1,39.6,122.8,81.0,Routine ICU medications,1,0,0,0,0,0,Death,0,0,11,1.41,False,True,False
+P0935,1,42.0,1,63.8,230.9,64.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.24,False,False,True
+P0936,1,67.0,1,98.7,225.5,95.7,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,1.3,False,False,True
+P0937,1,47.0,1,115.3,162.0,79.3,Routine ICU medications,0,1,0,0,0,1,Death,0,0,11,1.07,False,True,False
+P0938,1,70.0,1,61.9,135.2,84.3,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,3,0.83,False,False,True
+P0939,1,59.0,0,81.5,219.0,71.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.12,False,False,True
+P0940,1,30.0,1,89.8,314.3,89.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.86,False,False,True
+P0941,1,52.0,1,69.0,0.0,85.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.14,False,False,True
+P0942,1,26.0,1,69.0,210.1,66.2,Routine ICU medications,0,1,0,1,0,0,Death,0,0,14,1.66,False,True,False
+P0943,1,62.0,1,72.6,340.2,89.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.0,False,False,True
+P0944,1,63.0,0,108.8,199.1,84.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.03,False,False,True
+P0945,1,66.0,0,61.2,397.4,72.2,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,13,1.1,False,False,True
+P0946,1,62.0,0,87.4,257.1,58.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,8,1.24,False,False,True
+P0947,1,57.0,1,71.6,227.7,78.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.89,False,False,True
+P0948,1,67.0,0,79.0,243.5,74.2,Vancomycin; Furosemide,1,1,0,0,0,0,Discharged healthy,0,0,7,0.94,False,False,True
+P0949,1,64.0,1,83.2,321.8,75.3,Routine ICU medications,1,0,1,0,1,1,Discharged healthy,0,0,6,1.26,False,False,True
+P0950,1,80.0,0,63.8,350.8,69.3,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,12,0.95,False,False,True
+P0951,1,71.0,1,101.8,278.4,86.5,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,5,1.52,False,False,True
+P0952,1,61.0,0,94.7,198.0,83.0,Routine ICU medications,0,0,1,0,1,1,Chronic dialysis,1,2,11,0.76,True,False,False
+P0953,1,67.0,0,78.1,326.6,93.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.0,False,False,True
+P0954,1,50.0,0,144.6,142.4,95.9,Vancomycin; Furosemide,0,1,0,0,0,0,Chronic dialysis,0,0,9,0.5,True,False,False
+P0955,1,60.0,0,83.6,187.6,73.2,Routine ICU medications,0,1,1,0,1,1,Chronic dialysis,1,1,10,0.88,True,False,False
+P0956,1,78.0,1,73.1,360.3,70.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.77,False,False,True
+P0957,1,60.0,0,87.9,87.0,88.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.16,False,False,True
+P0958,1,82.0,0,49.5,296.9,76.1,Vancomycin; Furosemide,0,0,0,0,0,1,Death,1,3,6,0.77,False,True,False
+P0959,1,51.0,0,69.3,313.2,87.7,Routine ICU medications,1,1,0,0,0,1,Death,0,0,8,1.19,False,True,False
+P0960,1,83.0,1,51.2,226.5,82.0,Vancomycin; Furosemide,1,1,0,0,0,1,Discharged healthy,0,0,9,1.09,False,False,True
+P0961,1,57.0,1,127.6,303.5,73.0,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,4,0.72,False,False,True
+P0962,1,75.0,1,88.0,185.0,78.0,Routine ICU medications,1,0,0,0,0,1,Death,1,2,7,0.85,False,True,False
+P0963,1,67.0,1,78.6,263.3,60.1,Routine ICU medications,0,1,0,0,0,0,Death,0,0,3,0.75,False,True,False
+P0964,1,77.0,1,69.9,223.6,77.8,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,12,2.49,False,False,True
+P0965,1,82.0,1,46.6,168.6,68.3,Routine ICU medications,1,0,0,0,0,1,Chronic dialysis,0,0,2,0.87,True,False,False
+P0966,1,39.0,1,58.5,119.7,77.2,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,13,1.63,False,False,True
+P0967,1,57.0,0,85.5,254.8,83.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,0.61,False,False,True
+P0968,1,74.0,1,86.6,302.5,78.3,Routine ICU medications,0,1,1,0,0,1,Death,1,1,9,1.27,False,True,False
+P0969,1,44.0,1,52.9,276.7,88.8,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,6,1.64,False,False,True
+P0970,1,90.0,1,56.6,116.7,70.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.71,False,False,True
+P0971,1,64.0,0,75.3,379.6,78.7,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,8,1.32,False,False,True
+P0972,1,72.0,1,57.6,249.1,60.5,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,1,3,13,0.88,False,False,True
+P0973,1,62.0,1,102.9,126.8,80.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,0.67,False,False,True
+P0974,1,51.0,0,89.6,272.5,82.0,Routine ICU medications,0,0,0,1,0,1,Death,1,2,4,1.77,False,True,False
+P0975,1,87.0,0,94.3,296.6,60.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,1.24,False,False,True
+P0976,1,69.0,1,72.8,304.9,66.6,Routine ICU medications,0,0,0,0,0,0,Death,0,0,14,1.57,False,True,False
+P0977,1,64.0,0,100.1,93.9,76.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P0978,1,32.0,1,105.4,304.6,93.5,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,3,0.85,False,False,True
+P0979,1,63.0,0,76.6,130.4,92.6,Vancomycin; Furosemide,1,1,0,0,0,0,Discharged healthy,0,0,13,0.62,False,False,True
+P0980,1,48.0,1,102.1,148.8,64.7,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,3,1.2,False,False,True
+P0981,1,56.0,0,68.6,277.0,56.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,1.21,False,False,True
+P0982,1,66.0,0,112.0,235.6,79.4,Vancomycin; Furosemide,1,1,0,0,0,1,Discharged healthy,0,0,4,1.19,False,False,True
+P0983,1,66.0,0,92.3,42.9,76.8,Routine ICU medications,0,1,0,0,0,1,Death,1,3,4,1.09,False,True,False
+P0984,1,52.0,1,72.8,167.2,84.0,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,2,1.74,False,False,True
+P0985,1,60.0,1,80.1,137.5,75.6,Routine ICU medications,1,0,0,1,0,1,Death,0,0,14,1.61,False,True,False
+P0986,1,47.0,0,71.7,0.0,65.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.7,False,False,True
+P0987,1,57.0,1,83.9,228.7,79.8,Routine ICU medications,0,0,1,1,0,1,Discharged healthy,1,1,4,1.76,False,False,True
+P0988,1,51.0,1,71.4,218.2,76.8,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,4,3,0.81,False,False,True
+P0989,1,60.0,1,77.8,239.2,72.9,Vancomycin; Furosemide,1,0,0,0,0,0,Chronic dialysis,0,0,5,1.13,True,False,False
+P0990,1,86.0,1,80.0,281.9,75.2,Vancomycin; Furosemide,1,0,0,0,0,1,Discharged healthy,1,1,3,1.24,False,False,True
+P0991,1,43.0,1,101.4,332.1,81.4,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,2,0.88,False,False,True
+P0992,1,81.0,1,114.1,223.3,84.6,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,3,1.03,True,False,False
+P0993,1,58.0,0,91.6,0.0,78.6,Routine ICU medications,0,0,0,0,0,0,Death,0,0,13,0.98,False,True,False
+P0994,1,51.0,0,50.9,238.5,83.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.65,False,False,True
+P0995,1,62.0,0,91.4,221.5,65.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,1.63,False,False,True
+P0996,1,56.0,0,85.0,302.6,69.6,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,2,1.38,False,False,True
+P0997,1,73.0,0,99.0,431.0,61.9,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,6,1.42,False,False,True
+P0998,1,63.0,0,112.4,208.7,68.1,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,9,0.83,False,False,True
+P0999,1,51.0,1,86.4,355.4,70.0,Routine ICU medications,1,1,0,0,0,0,Death,0,0,4,0.54,False,True,False
+P1000,1,73.0,0,132.7,112.6,68.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,0.84,False,False,True
+P1001,1,66.0,1,82.3,310.6,85.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,0.74,False,False,True
+P1002,1,74.0,1,94.5,289.8,63.9,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,3,1.05,False,False,True
+P1003,1,70.0,0,79.3,82.0,96.7,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,6,0.92,False,False,True
+P1004,1,67.0,1,77.9,320.4,89.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,10,0.83,False,False,True
+P1005,1,60.0,1,115.0,342.9,89.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.99,False,False,True
+P1006,1,79.0,0,96.4,213.5,69.3,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,10,1.63,False,False,True
+P1007,1,39.0,0,64.8,237.1,77.6,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,7,1.2,False,False,True
+P1008,1,56.0,0,75.1,206.0,68.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,1.04,False,False,True
+P1009,1,53.0,1,122.9,127.2,79.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,0.86,False,False,True
+P1010,1,33.0,0,72.4,436.1,73.9,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,13,1.02,False,False,True
+P1011,1,80.0,1,112.7,217.3,74.4,Vancomycin; Furosemide,0,0,0,1,0,0,Discharged healthy,0,0,14,1.6,False,False,True
+P1012,1,90.0,1,106.8,342.3,98.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.29,False,False,True
+P1013,1,60.0,0,80.6,235.3,79.2,Routine ICU medications,0,1,0,1,0,0,Chronic dialysis,0,0,9,2.02,True,False,False
+P1014,1,41.0,1,79.9,71.7,69.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.01,False,False,True
+P1015,1,63.0,1,94.2,353.5,85.9,Routine ICU medications,0,0,0,1,0,0,Chronic dialysis,0,0,4,2.5,True,False,False
+P1016,1,47.0,0,108.6,189.7,68.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,0.83,False,False,True
+P1017,1,47.0,0,69.9,133.8,77.8,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,4,1.58,False,False,True
+P1018,1,60.0,0,100.1,127.1,66.9,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,14,0.88,True,False,False
+P1019,1,50.0,0,5.0,178.8,71.4,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,11,1.27,False,False,True
+P1020,1,90.0,0,86.2,251.1,78.7,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,13,1.11,False,False,True
+P1021,1,75.0,0,51.9,280.3,72.6,Vancomycin; Furosemide,1,1,0,1,0,1,Discharged healthy,0,0,5,1.28,False,False,True
+P1022,1,49.0,0,31.5,234.0,71.5,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,13,1.17,False,False,True
+P1023,1,65.0,1,102.8,202.3,77.6,Unknown,0,1,0,0,0,0,Discharged healthy,0,0,5,1.15,False,False,True
+P1024,1,54.0,0,104.3,161.1,58.6,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,6,0.69,False,False,True
+P1025,1,85.0,1,92.5,200.2,75.4,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,8,0.67,False,False,True
+P1026,1,56.0,1,115.6,185.7,78.0,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,12,0.93,False,False,True
+P1027,1,66.0,0,107.6,326.9,81.8,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,9,1.2,False,False,True
+P1028,1,83.0,0,109.9,278.0,84.7,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,11,1.2,False,False,True
+P1029,1,48.0,0,107.5,143.9,84.0,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,4,2.23,False,False,True
+P1030,1,42.0,1,89.8,295.9,83.4,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,9,0.93,False,False,True
+P1031,1,38.0,1,48.0,181.6,80.3,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,12,2.06,False,False,True
+P1032,1,61.0,1,105.0,106.7,62.2,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,14,1.85,False,False,True
+P1033,1,57.0,0,109.9,122.6,71.5,Unknown,1,0,0,0,0,1,Discharged healthy,0,0,3,0.78,False,False,True
+P1034,1,57.0,1,68.8,331.4,80.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,8,0.81,False,False,True
+P1035,1,71.0,0,97.1,198.8,79.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P1036,1,78.0,0,60.5,405.9,81.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,0.61,False,False,True
+P1037,1,59.0,0,139.3,238.3,71.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.8,False,False,True
+P1038,1,58.0,1,75.3,148.7,68.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.26,False,False,True
+P1039,1,58.0,0,53.8,313.3,83.7,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,0.5,False,False,True
+P1040,1,27.0,1,77.1,129.3,75.1,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,2,1.58,True,False,False
+P1041,1,41.0,1,83.1,251.4,81.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,1.1,False,False,True
+P1042,1,80.0,1,65.2,465.1,59.7,Routine ICU medications,0,0,0,0,0,0,Death,0,0,13,1.52,False,True,False
+P1043,1,48.0,0,73.0,336.4,95.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.13,False,False,True
+P1044,1,65.0,1,51.8,202.4,74.6,Routine ICU medications,1,0,0,1,0,0,Death,0,0,8,1.35,False,True,False
+P1045,1,45.0,1,58.7,297.5,84.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,1.63,False,False,True
+P1046,1,50.0,1,111.0,207.0,82.0,Routine ICU medications,1,0,1,0,0,0,Death,0,0,5,0.91,False,True,False
+P1047,1,44.0,1,87.3,192.2,62.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.63,False,False,True
+P1048,1,35.0,1,105.0,217.0,80.7,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,10,1.26,False,False,True
+P1049,1,42.0,1,79.3,64.0,70.3,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,4,0.55,False,False,True
+P1050,1,90.0,1,112.3,162.1,96.9,Routine ICU medications,1,1,0,0,0,1,Death,0,0,5,1.4,False,True,False
+P1051,1,82.0,1,121.1,143.0,82.0,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,3,0.97,False,False,True
+P1052,1,43.0,1,74.5,248.0,68.1,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,6,2.41,False,False,True
+P1053,1,40.0,0,62.5,307.4,73.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.54,False,False,True
+P1054,1,85.0,1,42.8,118.0,79.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.74,False,False,True
+P1055,1,66.0,1,69.8,440.0,74.9,Vancomycin; Furosemide,1,1,0,0,0,0,Discharged healthy,0,0,6,0.9,False,False,True
+P1056,1,51.0,0,63.4,213.7,72.3,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,3,1.22,False,False,True
+P1057,1,75.0,0,133.8,369.0,84.7,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,8,0.83,True,False,False
+P1058,1,59.0,1,59.4,164.6,65.5,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,8,2.58,False,False,True
+P1059,1,55.0,0,92.1,261.3,79.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,3,0.87,False,False,True
+P1060,1,69.0,1,106.7,174.9,80.6,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,1,12,0.82,False,False,True
+P1061,1,55.0,1,75.8,260.3,68.1,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,5,1.44,False,False,True
+P1062,1,42.0,0,100.3,112.8,70.1,Routine ICU medications,1,1,0,0,0,0,Death,0,0,7,1.28,False,True,False
+P1063,1,49.0,0,59.5,135.9,90.4,Vancomycin; Furosemide,1,0,1,0,0,0,Chronic dialysis,0,0,8,1.33,True,False,False
+P1064,1,63.0,1,59.0,341.0,81.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.84,False,False,True
+P1065,1,69.0,1,51.2,318.5,85.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.69,False,False,True
+P1066,1,61.0,1,80.6,239.2,72.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,1.07,False,False,True
+P1067,1,78.0,1,100.0,160.8,75.5,Vancomycin; Furosemide,0,0,0,1,0,0,Discharged healthy,0,0,3,1.87,False,False,True
+P1068,1,86.0,1,64.7,273.7,71.3,Vancomycin; Furosemide,1,0,1,0,0,1,Death,1,1,14,0.61,False,True,False
+P1069,1,80.0,0,72.5,232.2,73.5,Routine ICU medications,1,0,0,0,0,0,Chronic dialysis,0,0,3,0.5,True,False,False
+P1070,1,54.0,1,66.9,121.4,83.9,Routine ICU medications,1,1,0,1,0,1,Death,1,2,12,1.81,False,True,False
+P1071,1,59.0,0,82.1,174.2,67.5,Routine ICU medications,1,0,0,0,1,0,Discharged healthy,0,0,13,1.0,False,False,True
+P1072,1,69.0,1,128.3,132.3,84.5,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,8,1.82,False,False,True
+P1073,1,72.0,1,48.2,287.8,74.9,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,8,1.02,False,False,True
+P1074,1,40.0,0,112.7,174.0,73.3,Vancomycin; Furosemide,1,1,0,0,0,0,Discharged healthy,0,0,2,1.38,False,False,True
+P1075,1,38.0,1,111.0,263.4,73.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.26,False,False,True
+P1076,1,34.0,1,86.3,394.7,72.6,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,12,0.62,False,False,True
+P1077,1,55.0,1,107.8,238.3,91.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,1.01,False,False,True
+P1078,1,62.0,1,85.3,72.4,68.8,Routine ICU medications,1,0,0,0,0,0,Death,0,0,9,1.17,False,True,False
+P1079,1,76.0,1,100.9,156.3,83.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.37,False,False,True
+P1080,1,22.0,1,104.0,292.3,60.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.78,False,False,True
+P1081,1,62.0,0,49.3,327.3,69.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,0.66,False,False,True
+P1082,1,66.0,1,60.4,191.0,79.7,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,13,1.01,True,False,False
+P1083,1,36.0,0,86.7,441.5,84.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.96,False,False,True
+P1084,1,85.0,1,95.1,321.9,83.1,Routine ICU medications,0,0,1,1,0,0,Chronic dialysis,0,0,7,1.65,True,False,False
+P1085,1,49.0,0,46.0,259.2,78.7,Routine ICU medications,0,0,0,1,1,0,Discharged healthy,0,0,5,2.04,False,False,True
+P1086,1,70.0,1,97.4,355.1,84.5,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,1,4,7,1.21,False,False,True
+P1087,1,57.0,1,123.3,324.7,90.6,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,4,1.09,False,False,True
+P1088,1,49.0,0,72.2,253.9,75.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,3,1.23,False,False,True
+P1089,1,37.0,0,106.1,438.0,62.0,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,0,0,5,1.06,False,False,True
+P1090,1,40.0,1,126.8,122.0,60.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.99,False,False,True
+P1091,1,70.0,0,97.0,15.3,80.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.34,False,False,True
+P1092,1,57.0,1,85.7,305.9,80.6,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,14,1.01,True,False,False
+P1093,1,52.0,0,92.7,210.0,77.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,11,0.83,False,False,True
+P1094,1,76.0,1,75.9,339.5,87.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.27,False,False,True
+P1095,1,88.0,1,47.3,142.2,86.7,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,2,5,1.18,False,False,True
+P1096,1,70.0,0,41.9,142.0,76.6,Vancomycin; Furosemide,0,0,0,1,0,1,Death,1,3,13,1.97,False,True,False
+P1097,1,52.0,1,57.3,288.9,71.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,1.63,False,False,True
+P1098,1,65.0,1,59.9,189.8,73.6,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,7,1.68,False,False,True
+P1099,1,53.0,0,70.3,231.0,77.5,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,11,1.02,False,False,True
+P1100,1,90.0,0,105.7,273.5,98.1,Routine ICU medications,1,0,0,0,0,0,Death,0,0,13,1.66,False,True,False
+P1101,1,45.0,0,86.4,246.6,67.1,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,1,3,0.89,False,False,True
+P1102,1,77.0,1,112.0,153.8,74.3,Vancomycin; Furosemide,0,0,1,1,0,1,Discharged healthy,0,0,12,1.96,False,False,True
+P1103,1,74.0,0,73.2,128.9,86.9,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,1.12,False,False,True
+P1104,1,41.0,1,72.1,164.1,90.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.2,False,False,True
+P1105,1,85.0,0,38.5,251.2,70.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.98,False,False,True
+P1106,1,54.0,1,92.4,276.9,62.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,0.76,False,False,True
+P1107,1,53.0,0,92.4,92.2,65.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,1.33,False,False,True
+P1108,1,58.0,1,78.5,181.1,70.2,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,14,0.88,False,False,True
+P1109,1,79.0,1,93.2,188.5,63.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.99,False,False,True
+P1110,1,80.0,0,47.9,192.2,78.5,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,2,14,0.67,False,False,True
+P1111,1,62.0,1,93.8,238.0,60.3,Routine ICU medications,0,1,0,0,0,1,Chronic dialysis,0,0,5,0.74,True,False,False
+P1112,1,77.0,1,82.4,354.6,77.9,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,6,0.95,False,False,True
+P1113,1,50.0,0,130.9,305.1,50.0,Unknown,0,1,0,0,0,0,Chronic dialysis,0,0,10,1.14,True,False,False
+P1114,1,54.0,0,88.7,238.5,90.9,Vancomycin; Furosemide,0,0,0,1,0,1,Chronic dialysis,0,0,12,2.36,True,False,False
+P1115,1,84.0,1,104.5,235.9,62.0,Routine ICU medications,0,0,0,1,0,1,Death,1,1,9,1.98,False,True,False
+P1116,1,56.0,0,61.1,161.8,75.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.97,False,False,True
+P1117,1,47.0,1,59.6,311.5,88.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.95,False,False,True
+P1118,1,64.0,1,108.5,216.8,74.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,1.05,False,False,True
+P1119,1,53.0,0,25.2,114.6,78.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,1.16,False,False,True
+P1120,1,67.0,0,109.0,398.5,94.0,Routine ICU medications,1,0,0,0,1,0,Discharged healthy,0,0,6,0.93,False,False,True
+P1121,1,58.0,0,129.8,294.5,80.4,Routine ICU medications,1,1,0,1,0,0,Discharged healthy,0,0,6,1.43,False,False,True
+P1122,1,51.0,0,82.2,327.8,86.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.66,False,False,True
+P1123,1,64.0,0,90.2,118.1,63.9,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,2,0.96,False,False,True
+P1124,1,47.0,1,89.4,263.9,75.4,Routine ICU medications,1,0,0,1,0,1,Discharged healthy,0,0,12,1.89,False,False,True
+P1125,1,37.0,1,66.2,161.8,67.0,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,10,0.5,False,False,True
+P1126,1,39.0,1,70.4,373.6,91.3,Vancomycin; Furosemide,0,1,1,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P1127,1,75.0,0,141.5,367.4,50.0,Routine ICU medications,1,0,0,0,1,1,Discharged healthy,0,0,8,1.19,False,False,True
+P1128,1,50.0,0,74.8,341.0,76.2,Routine ICU medications,0,1,0,0,0,1,Chronic dialysis,0,0,3,0.84,True,False,False
+P1129,1,41.0,1,95.0,172.7,69.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,8,0.5,False,False,True
+P1130,1,75.0,0,104.1,140.5,74.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.56,False,False,True
+P1131,1,63.0,1,111.3,261.0,91.7,Routine ICU medications,0,0,0,1,1,1,Chronic dialysis,1,4,3,1.58,True,False,False
+P1132,1,53.0,0,84.0,266.4,90.4,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,13,1.24,False,False,True
+P1133,1,51.0,0,48.0,138.3,82.6,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,2,1.5,False,False,True
+P1134,1,73.0,1,80.5,83.5,73.6,Routine ICU medications,1,1,0,0,0,0,Death,0,0,6,1.91,False,True,False
+P1135,1,39.0,0,88.9,125.4,76.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,0.5,False,False,True
+P1136,1,31.0,0,84.3,202.4,70.4,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,4,0.53,False,False,True
+P1137,1,59.0,1,102.7,321.9,69.6,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,9,0.72,False,False,True
+P1138,1,90.0,0,135.5,31.1,73.9,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,14,0.96,False,False,True
+P1139,1,77.0,1,127.2,156.3,66.2,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,1,2,3,1.97,False,False,True
+P1140,1,38.0,1,51.6,268.3,85.0,Routine ICU medications,0,0,0,0,1,1,Discharged healthy,0,0,14,0.5,False,False,True
+P1141,1,54.0,0,81.1,131.9,66.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.88,False,False,True
+P1142,1,67.0,0,80.7,167.9,80.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.88,False,False,True
+P1143,1,58.0,1,94.0,123.8,75.7,Vancomycin; Furosemide,1,1,1,0,0,0,Discharged healthy,0,0,7,0.84,False,False,True
+P1144,1,60.0,1,107.9,204.7,79.8,Routine ICU medications,0,1,0,0,1,0,Death,0,0,9,1.52,False,True,False
+P1145,1,48.0,1,91.4,88.9,77.3,Routine ICU medications,0,1,0,1,1,1,Discharged healthy,1,1,12,1.68,False,False,True
+P1146,1,54.0,0,102.3,234.8,90.6,Vancomycin; Furosemide,1,0,1,0,0,0,Discharged healthy,0,0,7,0.7,False,False,True
+P1147,1,54.0,0,47.9,374.8,90.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,14,0.94,False,False,True
+P1148,1,63.0,1,99.1,301.1,76.0,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,5,1.04,False,False,True
+P1149,1,31.0,1,81.3,153.6,76.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,5,0.66,False,False,True
+P1150,1,59.0,1,89.8,200.5,76.2,Routine ICU medications,1,0,1,0,0,1,Chronic dialysis,0,0,11,1.19,True,False,False
+P1151,1,52.0,0,106.0,346.1,85.2,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,14,1.2,False,False,True
+P1152,1,75.0,1,62.8,313.3,77.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,0.52,False,False,True
+P1153,1,56.0,1,95.2,71.0,72.2,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P1154,1,45.0,0,34.7,258.6,90.7,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,11,1.11,False,False,True
+P1155,1,78.0,1,112.6,216.5,68.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,0.92,False,False,True
+P1156,1,87.0,0,84.1,411.9,74.5,Routine ICU medications,0,0,1,0,1,1,Discharged healthy,0,0,6,0.87,False,False,True
+P1157,1,74.0,1,80.8,359.3,64.2,Routine ICU medications,0,1,0,0,0,0,Death,0,0,13,1.64,False,True,False
+P1158,1,54.0,0,82.5,380.8,72.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P1159,1,23.0,1,84.7,220.1,71.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,0.92,False,False,True
+P1160,1,90.0,1,60.1,400.8,69.1,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,3,0.53,False,False,True
+P1161,1,46.0,1,57.2,296.5,83.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.87,False,False,True
+P1162,1,30.0,1,58.8,260.3,62.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,11,1.4,False,False,True
+P1163,1,54.0,0,61.8,294.0,95.7,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,0.84,False,False,True
+P1164,1,53.0,0,65.2,184.5,83.1,Routine ICU medications,1,1,0,1,0,1,Discharged healthy,1,2,12,1.85,False,False,True
+P1165,1,58.0,1,112.3,234.1,89.5,Routine ICU medications,0,0,0,1,0,0,Death,0,0,12,1.26,False,True,False
+P1166,1,72.0,1,94.6,241.9,74.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,11,1.2,False,False,True
+P1167,1,55.0,0,68.2,24.7,89.6,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,11,0.58,False,False,True
+P1168,1,39.0,1,110.4,143.5,78.1,Routine ICU medications,0,1,0,1,1,1,Death,1,1,12,1.87,False,True,False
+P1169,1,18.0,0,37.3,361.2,74.8,Routine ICU medications,0,0,0,0,0,1,Chronic dialysis,1,1,6,0.63,True,False,False
+P1170,1,81.0,0,79.4,380.3,93.8,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,8,1.44,False,False,True
+P1171,1,76.0,0,112.5,267.4,70.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.26,False,False,True
+P1172,1,83.0,1,52.5,154.3,88.3,Routine ICU medications,1,0,0,0,0,0,Death,0,0,5,0.85,False,True,False
+P1173,1,60.0,1,79.4,256.8,61.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.58,False,False,True
+P1174,1,59.0,1,60.6,276.9,85.3,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,7,1.33,False,False,True
+P1175,1,62.0,1,80.3,317.1,86.6,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,7,1.63,False,False,True
+P1176,1,36.0,1,55.6,257.2,67.9,Routine ICU medications,0,1,0,0,0,1,Chronic dialysis,0,0,4,1.3,True,False,False
+P1177,1,57.0,0,95.2,465.1,82.1,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,8,0.58,False,False,True
+P1178,1,60.0,0,58.0,214.8,75.1,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,10,1.17,True,False,False
+P1179,1,34.0,0,147.4,229.3,80.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.14,False,False,True
+P1180,1,70.0,0,87.7,198.5,73.2,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,3,1.31,False,False,True
+P1181,1,42.0,1,64.9,321.0,75.3,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,0,0,2,0.96,False,False,True
+P1182,1,50.0,0,86.0,317.0,76.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,2,1.1,False,False,True
+P1183,1,78.0,1,126.8,435.3,79.4,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,2,12,0.5,False,False,True
+P1184,1,52.0,0,51.1,267.5,81.3,Routine ICU medications,0,0,1,1,0,0,Discharged healthy,0,0,14,1.81,False,False,True
+P1185,1,56.0,0,100.7,261.9,75.6,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,7,1.78,False,False,True
+P1186,1,46.0,1,78.5,115.9,79.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,0.78,False,False,True
+P1187,1,41.0,0,82.7,372.0,59.9,Routine ICU medications,1,1,1,0,0,1,Chronic dialysis,0,0,14,0.5,True,False,False
+P1188,1,79.0,1,52.4,209.0,90.9,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,11,0.5,False,False,True
+P1189,1,63.0,1,85.8,262.1,87.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.41,False,False,True
+P1190,1,78.0,1,67.2,443.6,87.1,Vancomycin; Furosemide,0,1,0,1,0,0,Discharged healthy,0,0,11,1.12,False,False,True
+P1191,1,62.0,0,87.7,259.1,70.2,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,11,1.33,False,False,True
+P1192,1,42.0,0,61.8,143.6,90.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.79,False,False,True
+P1193,1,22.0,0,141.6,237.9,81.6,Unknown,1,1,0,0,0,0,Discharged healthy,0,0,10,1.19,False,False,True
+P1194,1,49.0,1,95.8,185.1,85.0,Vancomycin; Furosemide,1,1,1,0,0,0,Discharged healthy,0,0,5,0.86,False,False,True
+P1195,1,63.0,1,31.3,246.3,69.9,Routine ICU medications,1,0,0,0,0,0,Chronic dialysis,0,0,8,0.78,True,False,False
+P1196,1,71.0,1,91.0,228.0,74.5,Routine ICU medications,0,0,0,0,0,0,Death,0,0,12,1.26,False,True,False
+P1197,1,51.0,0,50.8,147.9,71.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,1.42,False,False,True
+P1198,1,74.0,1,95.0,100.6,80.4,Vancomycin; Furosemide,0,1,1,0,0,0,Discharged healthy,0,0,7,1.37,False,False,True
+P1199,1,45.0,1,84.3,170.5,72.0,Vancomycin; Furosemide,0,0,0,0,0,0,Death,0,0,9,1.19,False,True,False
+P1200,1,76.0,1,76.4,186.9,79.2,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,13,0.85,False,False,True
+P1201,1,57.0,0,68.5,233.5,85.3,Routine ICU medications,1,1,0,1,0,1,Discharged healthy,0,0,11,1.66,False,False,True
+P1202,1,51.0,0,81.5,213.6,77.7,Routine ICU medications,0,0,1,1,0,1,Discharged healthy,1,4,14,0.82,False,False,True
+P1203,1,53.0,1,76.2,236.5,64.9,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,7,1.15,False,False,True
+P1204,1,64.0,1,69.0,207.5,76.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,3,0.88,False,False,True
+P1205,1,60.0,0,37.2,345.5,82.3,Routine ICU medications,1,1,0,0,1,0,Chronic dialysis,0,0,8,0.87,True,False,False
+P1206,1,77.0,1,66.8,192.2,78.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.86,False,False,True
+P1207,1,43.0,0,101.5,361.9,81.1,Vancomycin; Furosemide,0,0,1,0,0,1,Discharged healthy,0,0,12,0.5,False,False,True
+P1208,1,40.0,1,54.8,246.3,84.0,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,0.72,False,False,True
+P1209,1,51.0,1,84.3,177.8,89.8,Routine ICU medications,0,0,1,1,0,1,Chronic dialysis,1,3,2,1.31,True,False,False
+P1210,1,20.0,0,91.1,150.3,83.0,Routine ICU medications,1,1,0,0,0,0,Death,0,0,3,1.07,False,True,False
+P1211,1,59.0,1,98.0,127.0,75.4,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,5,1.03,False,False,True
+P1212,1,53.0,1,97.4,302.6,77.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.03,False,False,True
+P1213,1,69.0,0,93.5,222.3,76.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,0.5,False,False,True
+P1214,1,46.0,0,75.2,328.7,70.6,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,1.53,False,False,True
+P1215,1,43.0,0,100.2,236.4,70.1,Routine ICU medications,1,0,1,1,0,0,Discharged healthy,0,0,7,2.12,False,False,True
+P1216,1,46.0,1,22.6,266.4,84.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,1.26,False,False,True
+P1217,1,66.0,0,92.6,161.8,78.9,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,13,0.75,False,False,True
+P1218,1,63.0,0,72.1,148.5,65.9,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,1.57,False,False,True
+P1219,1,64.0,1,76.5,288.9,77.7,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,0.96,False,False,True
+P1220,1,53.0,0,114.2,117.9,96.1,Vancomycin; Furosemide,1,1,1,0,0,0,Chronic dialysis,0,0,12,0.6,True,False,False
+P1221,1,36.0,1,81.4,231.9,82.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,1.42,False,False,True
+P1222,1,57.0,0,67.5,327.0,76.0,Routine ICU medications,0,1,1,0,1,0,Discharged healthy,0,0,5,0.64,False,False,True
+P1223,1,56.0,1,60.0,136.1,85.3,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,13,1.87,False,False,True
+P1224,1,66.0,0,90.8,144.9,88.4,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,2,1.14,False,False,True
+P1225,1,56.0,0,115.1,130.2,77.2,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,13,0.6,False,False,True
+P1226,1,57.0,1,109.4,154.7,73.4,Routine ICU medications,1,1,0,1,0,1,Death,1,1,14,2.74,False,True,False
+P1227,1,46.0,0,130.3,20.2,90.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,0.79,False,False,True
+P1228,1,70.0,0,72.4,237.7,86.2,Routine ICU medications,0,0,1,1,0,0,Chronic dialysis,0,0,2,1.95,True,False,False
+P1229,1,59.0,0,75.5,111.6,75.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,1.26,False,False,True
+P1230,1,62.0,0,75.7,200.4,85.4,Vancomycin; Furosemide,1,1,0,1,0,1,Death,0,0,6,2.19,False,True,False
+P1231,1,57.0,1,77.0,53.7,71.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.16,False,False,True
+P1232,1,68.0,0,149.1,246.6,78.1,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,13,0.84,False,False,True
+P1233,1,50.0,1,74.2,176.1,81.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.28,False,False,True
+P1234,1,24.0,0,94.4,188.7,85.1,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,13,0.98,False,False,True
+P1235,1,69.0,0,118.1,349.5,79.0,Routine ICU medications,0,0,1,1,1,1,Discharged healthy,1,3,10,2.11,False,False,True
+P1236,1,74.0,1,87.0,219.1,74.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,1.22,False,False,True
+P1237,1,32.0,1,121.5,135.3,78.4,Routine ICU medications,0,1,0,0,1,0,Death,0,0,9,0.69,False,True,False
+P1238,1,50.0,1,112.4,250.8,64.2,Routine ICU medications,0,1,0,0,0,1,Chronic dialysis,0,0,5,0.97,True,False,False
+P1239,1,60.0,1,91.4,96.3,80.2,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,11,1.14,False,False,True
+P1240,1,58.0,1,85.3,114.8,90.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.9,False,False,True
+P1241,1,79.0,0,89.7,220.7,71.0,Routine ICU medications,0,1,1,0,0,1,Death,0,0,10,0.6,False,True,False
+P1242,1,37.0,0,84.5,151.2,68.9,Vancomycin; Furosemide,1,1,1,0,0,1,Discharged healthy,0,0,12,0.97,False,False,True
+P1243,1,47.0,1,73.5,227.9,87.2,Routine ICU medications,1,0,0,1,0,0,Chronic dialysis,0,0,7,1.26,True,False,False
+P1244,1,67.0,0,83.6,150.9,77.5,Unknown,1,1,0,0,0,0,Discharged healthy,0,0,14,1.0,False,False,True
+P1245,1,59.0,1,93.5,254.1,70.1,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,8,0.5,False,False,True
+P1246,1,67.0,0,68.8,236.6,88.9,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,6,0.89,False,False,True
+P1247,1,64.0,0,43.0,277.4,85.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,0.53,False,False,True
+P1248,1,77.0,1,84.7,352.0,70.7,Vancomycin; Furosemide,0,0,0,0,0,0,Death,0,0,9,1.39,False,True,False
+P1249,1,52.0,1,105.8,226.7,94.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,0.5,False,False,True
+P1250,1,64.0,0,107.8,199.6,70.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.78,False,False,True
+P1251,1,75.0,0,70.2,270.4,80.6,Vancomycin; Furosemide,1,1,0,1,0,1,Discharged healthy,0,0,11,1.05,False,False,True
+P1252,1,67.0,1,95.5,187.3,86.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.95,False,False,True
+P1253,1,62.0,0,79.6,170.2,82.9,Vancomycin; Furosemide,0,1,1,0,0,0,Discharged healthy,0,0,11,0.64,False,False,True
+P1254,1,90.0,1,98.4,215.5,82.5,Unknown,1,1,0,0,0,1,Discharged healthy,0,0,2,1.13,False,False,True
+P1255,1,88.0,1,89.6,242.7,81.6,Routine ICU medications,1,1,0,0,0,1,Chronic dialysis,1,2,12,1.13,True,False,False
+P1256,1,54.0,1,59.9,378.6,60.4,Routine ICU medications,1,0,0,1,0,0,Discharged healthy,0,0,8,2.24,False,False,True
+P1257,1,73.0,1,114.4,118.0,84.2,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,3,0.5,False,False,True
+P1258,1,44.0,0,73.1,148.9,70.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.41,False,False,True
+P1259,1,74.0,1,129.3,190.8,96.1,Routine ICU medications,0,1,0,1,0,1,Discharged healthy,0,0,10,1.72,False,False,True
+P1260,1,90.0,1,103.7,105.9,77.6,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,3,1.84,False,False,True
+P1261,1,79.0,0,88.2,365.1,90.9,Routine ICU medications,1,1,1,1,0,1,Chronic dialysis,1,4,4,1.63,True,False,False
+P1262,1,64.0,1,103.4,287.0,72.7,Routine ICU medications,0,0,0,0,1,0,Chronic dialysis,0,0,5,0.54,True,False,False
+P1263,1,71.0,1,63.6,272.0,57.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,1.13,False,False,True
+P1264,1,65.0,1,82.1,201.4,83.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.91,False,False,True
+P1265,1,48.0,0,95.5,335.3,77.1,Routine ICU medications,1,1,0,1,0,1,Death,1,4,8,1.69,False,True,False
+P1266,1,53.0,1,41.9,337.6,71.2,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,8,1.84,False,False,True
+P1267,1,77.0,0,39.8,148.6,70.2,Routine ICU medications,1,0,0,0,0,0,Death,0,0,6,1.44,False,True,False
+P1268,1,83.0,1,98.9,277.0,63.0,Routine ICU medications,1,1,0,1,1,1,Discharged healthy,0,0,7,1.41,False,False,True
+P1269,1,68.0,0,116.5,187.5,73.4,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,1,7,1.03,False,False,True
+P1270,1,63.0,1,75.9,141.9,87.0,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,12,0.9,False,False,True
+P1271,1,90.0,1,32.4,285.4,77.7,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,13,0.74,False,False,True
+P1272,1,84.0,1,78.7,359.6,81.2,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,0.68,False,False,True
+P1273,1,63.0,1,103.2,121.6,94.3,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,0,0,6,0.72,False,False,True
+P1274,1,90.0,0,78.2,273.4,69.5,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,7,0.67,False,False,True
+P1275,1,31.0,0,71.0,266.1,84.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.45,False,False,True
+P1276,1,83.0,1,84.7,356.3,82.2,Vancomycin; Furosemide,0,1,1,0,1,1,Discharged healthy,0,0,6,0.5,False,False,True
+P1277,1,90.0,0,83.0,111.7,58.0,Routine ICU medications,1,1,0,1,0,1,Discharged healthy,1,3,11,2.58,False,False,True
+P1278,1,59.0,1,109.8,249.1,65.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,12,0.98,False,False,True
+P1279,1,46.0,0,73.3,284.6,63.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,1.2,False,False,True
+P1280,1,58.0,0,80.0,222.5,80.7,Routine ICU medications,0,1,0,0,0,0,Death,0,0,7,1.4,False,True,False
+P1281,1,22.0,1,52.2,200.0,92.1,Routine ICU medications,0,0,0,0,0,0,Death,0,0,7,1.22,False,True,False
+P1282,1,67.0,1,79.9,130.2,78.5,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,14,0.5,False,False,True
+P1283,1,67.0,1,62.6,240.1,69.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.84,False,False,True
+P1284,1,46.0,1,94.8,271.9,84.8,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,3,0.87,True,False,False
+P1285,1,42.0,0,124.8,291.6,56.1,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,1,4,9,1.57,False,False,True
+P1286,1,45.0,0,127.9,90.2,99.5,Routine ICU medications,0,1,0,0,0,1,Death,0,0,3,1.06,False,True,False
+P1287,1,45.0,1,138.4,169.9,87.8,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,3,0.87,False,False,True
+P1288,1,66.0,0,100.1,62.1,79.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.6,False,False,True
+P1289,1,56.0,1,73.5,199.1,85.8,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,6,1.0,False,False,True
+P1290,1,26.0,1,40.1,101.7,100.8,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,1.36,False,False,True
+P1291,1,44.0,1,70.8,119.7,94.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.43,False,False,True
+P1292,1,47.0,1,111.4,134.3,83.2,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,13,1.33,False,False,True
+P1293,1,41.0,0,18.9,219.1,92.8,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,3,1.43,False,False,True
+P1294,1,78.0,1,47.1,330.8,78.4,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,4,0.99,False,False,True
+P1295,1,62.0,0,83.4,147.9,104.9,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,3,0.5,False,False,True
+P1296,1,74.0,1,103.8,225.6,76.7,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,4,1.45,False,False,True
+P1297,1,86.0,0,105.9,172.5,86.1,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,0,0,11,0.83,False,False,True
+P1298,1,75.0,1,102.1,93.2,72.7,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,7,1.38,True,False,False
+P1299,1,63.0,0,73.5,382.3,97.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,13,0.78,False,False,True
+P1300,1,56.0,0,97.8,180.4,86.2,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,8,0.79,False,False,True
+P1301,1,78.0,1,51.9,239.0,90.3,Routine ICU medications,1,0,0,0,0,0,Death,0,0,4,0.83,False,True,False
+P1302,1,59.0,0,97.2,122.2,90.4,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,2,0.72,False,False,True
+P1303,1,40.0,0,35.6,109.9,79.8,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,13,0.51,False,False,True
+P1304,1,41.0,0,74.0,178.7,100.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,12,0.81,False,False,True
+P1305,1,74.0,0,111.0,345.8,81.8,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,9,1.51,False,False,True
+P1306,1,54.0,0,54.2,151.3,94.3,Vancomycin; Furosemide,1,0,0,0,1,0,Chronic dialysis,0,0,3,1.73,True,False,False
+P1307,1,51.0,1,62.1,179.6,82.2,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,8,0.57,False,False,True
+P1308,1,54.0,0,91.5,281.3,54.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,2,0.92,False,False,True
+P1309,1,68.0,1,108.4,185.7,89.4,Routine ICU medications,0,1,1,0,0,0,Chronic dialysis,0,0,13,0.95,True,False,False
+P1310,1,64.0,0,72.2,275.1,83.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,1.28,False,False,True
+P1311,1,84.0,0,113.5,293.2,81.4,Unknown,1,0,1,0,0,0,Discharged healthy,0,0,10,1.08,False,False,True
+P1312,1,21.0,1,80.1,248.1,66.7,Routine ICU medications,0,0,1,1,0,1,Discharged healthy,1,4,2,1.89,False,False,True
+P1313,1,46.0,1,103.4,40.2,76.8,Routine ICU medications,0,0,1,1,0,0,Discharged healthy,0,0,10,1.83,False,False,True
+P1314,1,41.0,0,52.3,120.9,85.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.91,False,False,True
+P1315,1,50.0,0,12.1,166.3,83.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,13,0.95,False,False,True
+P1316,1,60.0,1,54.4,413.4,89.2,Unknown,1,0,1,1,0,1,Discharged healthy,0,0,8,1.56,False,False,True
+P1317,1,84.0,0,79.3,247.5,81.5,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,10,0.68,False,False,True
+P1318,1,63.0,1,90.1,304.8,82.4,Routine ICU medications,0,0,0,0,1,1,Chronic dialysis,0,0,11,0.59,True,False,False
+P1319,1,43.0,0,51.2,267.6,65.9,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,6,0.98,False,False,True
+P1320,1,73.0,0,112.8,207.6,87.8,Routine ICU medications,1,0,1,0,0,0,Chronic dialysis,0,0,12,0.79,True,False,False
+P1321,1,64.0,0,52.5,328.7,85.1,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,5,0.5,True,False,False
+P1322,1,90.0,0,51.0,199.4,62.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,1.56,False,False,True
+P1323,1,47.0,0,40.1,137.7,69.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.65,False,False,True
+P1324,1,50.0,0,79.0,110.7,86.1,Routine ICU medications,0,1,1,0,0,0,Chronic dialysis,0,0,2,1.1,True,False,False
+P1325,1,39.0,0,109.9,163.4,71.0,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,3,13,0.85,False,False,True
+P1326,1,60.0,0,97.3,134.1,67.9,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,1.5,False,False,True
+P1327,1,80.0,1,105.4,342.0,88.6,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,2,1.21,False,False,True
+P1328,1,63.0,1,68.8,355.0,71.2,Routine ICU medications,0,1,1,0,1,1,Discharged healthy,0,0,4,0.69,False,False,True
+P1329,1,64.0,0,91.3,253.2,66.8,Vancomycin; Furosemide,0,1,0,1,0,1,Death,0,0,3,2.01,False,True,False
+P1330,1,60.0,0,76.7,108.6,93.7,Routine ICU medications,0,1,0,1,0,1,Chronic dialysis,1,3,14,2.17,True,False,False
+P1331,1,60.0,0,67.9,226.4,69.0,Vancomycin; Furosemide,0,1,0,0,0,0,Death,0,0,8,1.04,False,True,False
+P1332,1,78.0,1,64.8,332.2,74.7,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,3,0.67,False,False,True
+P1333,1,75.0,1,85.9,341.3,72.9,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,7,1.38,False,False,True
+P1334,1,70.0,1,113.3,186.4,82.6,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,11,0.92,False,False,True
+P1335,1,56.0,1,97.3,156.1,64.4,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,4,1.09,False,False,True
+P1336,1,39.0,0,111.9,244.0,70.2,Vancomycin; Furosemide,0,0,0,0,0,0,Death,0,0,13,0.57,False,True,False
+P1337,1,66.0,1,76.7,200.5,70.4,Routine ICU medications,0,0,1,0,0,1,Chronic dialysis,1,1,12,1.01,True,False,False
+P1338,1,60.0,0,98.4,220.4,75.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.22,False,False,True
+P1339,1,42.0,1,92.5,121.1,100.9,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.04,False,False,True
+P1340,1,72.0,1,28.0,265.7,58.1,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,12,0.64,False,False,True
+P1341,1,55.0,1,103.8,162.3,77.0,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,13,1.14,False,False,True
+P1342,1,67.0,0,120.8,283.4,81.2,Routine ICU medications,1,0,1,1,0,0,Death,0,0,12,1.28,False,True,False
+P1343,1,35.0,1,91.0,310.3,72.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.28,False,False,True
+P1344,1,34.0,1,82.4,376.7,82.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,1.34,False,False,True
+P1345,1,45.0,1,114.7,251.0,68.5,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,7,0.93,False,False,True
+P1346,1,56.0,0,96.4,264.8,70.0,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,14,1.25,False,False,True
+P1347,1,84.0,0,111.1,216.1,60.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,0.74,False,False,True
+P1348,1,56.0,0,74.4,88.5,80.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,7,0.68,False,False,True
+P1349,1,51.0,1,113.5,272.2,67.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,7,0.82,False,False,True
+P1350,1,75.0,0,85.9,152.8,80.9,Routine ICU medications,1,1,0,0,1,0,Discharged healthy,0,0,11,0.5,False,False,True
+P1351,1,76.0,1,100.1,228.6,69.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,1.06,False,False,True
+P1352,1,63.0,1,106.1,228.4,85.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,7,1.3,False,False,True
+P1353,1,54.0,0,100.0,377.2,83.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,14,0.71,False,False,True
+P1354,1,53.0,1,101.0,112.0,65.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.9,False,False,True
+P1355,1,71.0,1,81.3,170.9,83.8,Unknown,1,0,0,0,1,1,Chronic dialysis,0,0,6,0.69,True,False,False
+P1356,1,28.0,1,92.8,195.9,80.6,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,1,10,1.21,False,False,True
+P1357,1,79.0,1,116.3,99.2,83.3,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,10,0.92,False,False,True
+P1358,1,50.0,1,105.3,234.0,70.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,8,0.92,False,False,True
+P1359,1,61.0,1,87.3,29.0,84.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,8,0.52,False,False,True
+P1360,1,72.0,0,111.9,181.7,78.9,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,5,1.48,False,False,True
+P1361,1,61.0,1,97.9,204.1,83.5,Routine ICU medications,0,0,0,1,0,0,Discharged healthy,0,0,14,1.47,False,False,True
+P1362,1,69.0,1,70.8,108.7,76.9,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,4,1.03,False,False,True
+P1363,1,63.0,0,111.1,218.7,75.7,Vancomycin; Furosemide,1,1,0,0,1,0,Discharged healthy,0,0,11,0.9,False,False,True
+P1364,1,87.0,1,65.7,140.2,78.5,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,1,6,1.19,False,False,True
+P1365,1,60.0,1,82.3,215.3,86.7,Routine ICU medications,1,0,0,0,0,0,Death,0,0,8,1.17,False,True,False
+P1366,1,74.0,0,84.1,173.4,73.3,Routine ICU medications,1,1,0,0,0,0,Chronic dialysis,0,0,2,1.34,True,False,False
+P1367,1,56.0,1,87.1,142.6,90.2,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,8,1.29,False,False,True
+P1368,1,67.0,0,68.3,228.7,93.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,1.5,False,False,True
+P1369,1,80.0,1,73.4,313.0,63.8,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,7,1.08,False,False,True
+P1370,1,69.0,0,88.0,243.1,92.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,0.91,False,False,True
+P1371,1,52.0,1,48.8,157.1,70.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,1.18,False,False,True
+P1372,1,73.0,1,59.9,164.3,77.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,4,0.8,False,False,True
+P1373,1,40.0,0,95.0,28.1,83.6,Routine ICU medications,1,1,0,0,0,0,Death,0,0,8,0.63,False,True,False
+P1374,1,78.0,1,73.5,390.2,72.6,Routine ICU medications,1,1,0,1,0,1,Discharged healthy,0,0,5,2.07,False,False,True
+P1375,1,83.0,0,112.7,150.5,95.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.5,False,False,True
+P1376,1,77.0,1,35.9,283.2,82.8,Routine ICU medications,1,1,0,0,1,1,Discharged healthy,0,0,13,1.07,False,False,True
+P1377,1,75.0,0,93.9,169.2,66.7,Unknown,0,0,0,0,0,0,Discharged healthy,0,0,2,0.89,False,False,True
+P1378,1,44.0,0,119.7,171.8,98.4,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,1,4,6,1.26,False,False,True
+P1379,1,56.0,0,88.3,244.3,86.0,Vancomycin; Furosemide,1,1,0,0,0,1,Chronic dialysis,1,4,9,1.47,True,False,False
+P1380,1,90.0,0,88.9,249.6,67.3,Routine ICU medications,1,0,0,0,0,1,Chronic dialysis,0,0,2,1.24,True,False,False
+P1381,1,46.0,0,65.3,300.9,70.9,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,7,1.33,False,False,True
+P1382,1,72.0,0,85.5,324.3,77.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,2,1.21,False,False,True
+P1383,1,56.0,0,112.3,239.7,67.7,Routine ICU medications,1,0,0,1,0,1,Discharged healthy,0,0,10,1.7,False,False,True
+P1384,1,41.0,0,49.4,132.1,72.9,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,14,1.44,False,False,True
+P1385,1,73.0,0,70.8,256.2,78.5,Routine ICU medications,1,0,0,0,1,1,Discharged healthy,0,0,7,1.18,False,False,True
+P1386,1,47.0,0,123.2,246.6,77.5,Routine ICU medications,1,0,0,0,0,1,Chronic dialysis,0,0,10,0.74,True,False,False
+P1387,1,65.0,0,74.6,205.6,65.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,3,0.71,False,False,True
+P1388,1,64.0,0,108.7,185.4,70.9,Routine ICU medications,0,1,0,0,0,0,Death,0,0,2,1.06,False,True,False
+P1389,1,79.0,0,52.6,191.8,77.1,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,10,1.25,False,False,True
+P1390,1,60.0,1,43.8,361.7,76.5,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,4,1.13,True,False,False
+P1391,1,39.0,1,157.2,111.3,95.3,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,6,0.71,False,False,True
+P1392,1,65.0,1,81.7,273.3,73.6,Routine ICU medications,1,1,1,0,0,1,Death,1,3,6,1.07,False,True,False
+P1393,1,53.0,1,28.1,336.4,79.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,0.73,False,False,True
+P1394,1,57.0,0,63.0,150.4,69.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,0.67,False,False,True
+P1395,1,42.0,1,83.6,176.6,57.2,Routine ICU medications,0,1,0,0,0,0,Death,0,0,12,1.38,False,True,False
+P1396,1,68.0,0,36.2,230.9,83.4,Routine ICU medications,1,1,0,1,0,1,Death,0,0,13,1.67,False,True,False
+P1397,1,51.0,1,132.4,329.9,81.5,Routine ICU medications,0,0,0,0,0,1,Chronic dialysis,0,0,4,1.47,True,False,False
+P1398,1,73.0,1,69.9,303.2,73.7,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,0.82,False,False,True
+P1399,1,54.0,1,92.8,328.9,88.3,Routine ICU medications,1,1,0,0,0,1,Discharged healthy,0,0,2,0.82,False,False,True
+P1400,1,56.0,1,123.2,210.0,66.5,Routine ICU medications,1,0,1,0,1,1,Discharged healthy,1,2,6,0.5,False,False,True
+P1401,1,77.0,1,63.1,205.1,93.6,Vancomycin; Furosemide,0,0,0,0,0,0,Discharged healthy,0,0,3,1.16,False,False,True
+P1402,1,67.0,0,72.1,275.6,83.2,Routine ICU medications,0,1,0,0,1,1,Discharged healthy,0,0,13,1.23,False,False,True
+P1403,1,53.0,1,60.2,328.7,77.6,Routine ICU medications,0,1,1,0,0,1,Discharged healthy,0,0,13,0.84,False,False,True
+P1404,1,89.0,0,91.9,234.8,80.6,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,0.86,False,False,True
+P1405,1,66.0,1,100.5,204.4,68.7,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,10,1.16,False,False,True
+P1406,1,57.0,1,58.8,214.0,79.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,1.13,False,False,True
+P1407,1,70.0,0,95.4,112.7,59.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.5,False,False,True
+P1408,1,84.0,0,66.2,249.3,73.3,Routine ICU medications,1,0,0,0,0,1,Discharged healthy,0,0,4,0.63,False,False,True
+P1409,1,45.0,0,129.6,302.2,77.1,Unknown,0,1,1,1,0,0,Discharged healthy,0,0,2,1.34,False,False,True
+P1410,1,36.0,1,66.4,63.7,98.5,Unknown,0,0,0,0,0,0,Discharged healthy,0,0,11,0.76,False,False,True
+P1411,1,53.0,0,131.5,326.2,76.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,0.5,False,False,True
+P1412,1,56.0,1,89.0,283.8,88.5,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,6,1.06,False,False,True
+P1413,1,40.0,1,100.3,118.6,91.7,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,14,0.5,False,False,True
+P1414,1,68.0,1,76.0,336.9,87.4,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,12,0.87,False,False,True
+P1415,1,63.0,0,118.2,214.5,67.8,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,6,1.0,False,False,True
+P1416,1,64.0,1,49.6,254.7,80.5,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,5,0.62,True,False,False
+P1417,1,82.0,0,75.9,305.9,78.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.52,False,False,True
+P1418,1,65.0,0,82.9,195.0,92.0,Routine ICU medications,0,0,0,0,0,0,Death,0,0,3,1.96,False,True,False
+P1419,1,79.0,1,68.5,132.1,85.1,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,9,0.89,False,False,True
+P1420,1,63.0,0,102.5,257.9,92.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,1.35,False,False,True
+P1421,1,82.0,1,84.7,255.0,84.7,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,5,1.73,False,False,True
+P1422,1,49.0,1,66.1,206.8,68.4,Routine ICU medications,1,0,0,1,0,1,Chronic dialysis,1,2,4,1.87,True,False,False
+P1423,1,69.0,0,78.0,195.0,74.7,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,6,1.08,False,False,True
+P1424,1,68.0,0,55.6,266.9,93.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,13,1.11,False,False,True
+P1425,1,48.0,1,91.8,208.3,85.1,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.83,False,False,True
+P1426,1,74.0,0,46.6,282.9,76.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.37,False,False,True
+P1427,1,81.0,1,30.5,172.4,73.0,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,8,0.65,False,False,True
+P1428,1,69.0,1,89.0,390.4,72.6,Routine ICU medications,0,1,1,1,0,1,Discharged healthy,0,0,2,1.81,False,False,True
+P1429,1,52.0,1,122.3,235.8,66.2,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,4,1.23,False,False,True
+P1430,1,65.0,0,63.5,194.0,87.9,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,6,1.68,False,False,True
+P1431,1,68.0,0,53.1,328.2,86.1,Routine ICU medications,0,1,0,1,1,1,Discharged healthy,1,3,8,1.59,False,False,True
+P1432,1,53.0,0,102.7,60.6,87.3,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,14,0.61,False,False,True
+P1433,1,64.0,0,80.9,231.1,70.4,Routine ICU medications,0,0,1,1,0,0,Discharged healthy,0,0,10,2.01,False,False,True
+P1434,1,52.0,1,95.8,404.2,54.3,Routine ICU medications,0,1,0,0,0,1,Discharged healthy,0,0,8,1.15,False,False,True
+P1435,1,53.0,1,44.0,179.7,82.9,Vancomycin; Furosemide,0,1,0,1,0,0,Death,0,0,4,2.33,False,True,False
+P1436,1,81.0,0,67.9,70.6,72.7,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,4,0.57,False,False,True
+P1437,1,54.0,0,69.1,69.9,69.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,4,1.22,False,False,True
+P1438,1,49.0,1,82.9,108.0,76.8,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,6,0.5,False,False,True
+P1439,1,71.0,0,141.1,103.5,65.1,Vancomycin; Furosemide,0,0,1,0,0,0,Death,0,0,7,0.66,False,True,False
+P1440,1,60.0,1,79.5,126.3,76.2,Routine ICU medications,0,0,1,0,0,0,Chronic dialysis,0,0,11,0.76,True,False,False
+P1441,1,32.0,1,86.8,392.2,77.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,9,0.69,False,False,True
+P1442,1,48.0,1,107.6,199.8,96.3,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,9,0.79,False,False,True
+P1443,1,45.0,0,79.8,64.6,84.3,Routine ICU medications,0,0,0,1,0,1,Death,0,0,12,1.7,False,True,False
+P1444,1,86.0,1,93.8,219.8,64.0,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,11,0.87,False,False,True
+P1445,1,52.0,0,96.2,169.1,79.1,Routine ICU medications,1,1,1,0,0,0,Death,0,0,10,1.38,False,True,False
+P1446,1,37.0,0,107.0,268.7,61.8,Vancomycin; Furosemide,0,1,0,0,0,0,Chronic dialysis,0,0,13,0.87,True,False,False
+P1447,1,74.0,1,121.2,213.6,92.4,Routine ICU medications,0,1,1,0,0,0,Discharged healthy,0,0,3,0.93,False,False,True
+P1448,1,78.0,1,61.1,214.7,77.4,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,14,1.1,False,False,True
+P1449,1,22.0,1,58.3,299.4,71.7,Routine ICU medications,0,1,0,0,0,0,Chronic dialysis,0,0,11,0.93,True,False,False
+P1450,1,39.0,1,98.6,368.8,83.5,Routine ICU medications,1,0,1,0,0,0,Discharged healthy,0,0,3,1.41,False,False,True
+P1451,1,49.0,1,117.1,402.5,71.6,Routine ICU medications,0,0,1,0,0,0,Discharged healthy,0,0,2,1.52,False,False,True
+P1452,1,76.0,1,50.9,109.5,80.1,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,0,0,7,1.25,False,False,True
+P1453,1,69.0,1,23.5,176.8,66.9,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,1.81,False,False,True
+P1454,1,64.0,1,70.6,0.0,71.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,2,1.15,False,False,True
+P1455,1,64.0,1,85.0,383.3,95.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,9,1.51,False,False,True
+P1456,1,61.0,0,101.9,134.8,77.2,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,7,1.14,False,False,True
+P1457,1,88.0,1,82.0,177.1,89.0,Vancomycin; Furosemide,0,1,0,0,0,1,Discharged healthy,0,0,5,0.94,False,False,True
+P1458,1,47.0,1,54.1,120.6,86.1,Routine ICU medications,0,1,0,1,1,0,Discharged healthy,0,0,3,1.99,False,False,True
+P1459,1,46.0,1,74.9,248.4,75.8,Routine ICU medications,0,1,0,0,1,0,Discharged healthy,0,0,5,1.23,False,False,True
+P1460,1,68.0,1,99.3,94.2,82.3,Vancomycin; Furosemide,0,1,0,0,0,0,Discharged healthy,0,0,7,0.85,False,False,True
+P1461,1,38.0,0,56.8,142.7,91.0,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,0.97,False,False,True
+P1462,1,72.0,1,71.7,258.2,74.6,Routine ICU medications,0,0,0,0,0,0,Chronic dialysis,0,0,10,1.12,True,False,False
+P1463,1,79.0,1,61.1,152.4,77.0,Vancomycin; Furosemide,0,0,0,0,0,0,Death,0,0,10,0.9,False,True,False
+P1464,1,38.0,1,118.5,161.4,62.7,Routine ICU medications,0,0,0,1,0,1,Discharged healthy,0,0,9,1.87,False,False,True
+P1465,1,84.0,0,106.6,144.6,69.2,Routine ICU medications,1,0,0,0,0,0,Death,0,0,6,1.2,False,True,False
+P1466,1,89.0,1,110.1,140.0,70.5,Routine ICU medications,1,1,0,1,0,1,Chronic dialysis,1,4,4,1.89,True,False,False
+P1467,1,45.0,0,69.0,252.3,83.6,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,12,0.69,False,False,True
+P1468,1,43.0,0,113.8,291.2,89.5,Routine ICU medications,0,0,1,0,0,0,Death,0,0,2,1.17,False,True,False
+P1469,1,87.0,1,74.9,282.6,66.5,Routine ICU medications,0,1,0,1,0,1,Death,0,0,13,1.97,False,True,False
+P1470,1,90.0,1,79.3,167.0,71.7,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,10,1.44,False,False,True
+P1471,1,90.0,0,66.5,198.2,78.3,Routine ICU medications,0,0,1,0,0,1,Discharged healthy,1,1,5,1.08,False,False,True
+P1472,1,89.0,0,103.2,391.0,84.0,Vancomycin; Furosemide,1,1,0,1,0,1,Discharged healthy,0,0,7,1.53,False,False,True
+P1473,1,52.0,1,85.8,260.5,86.4,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,0.66,False,False,True
+P1474,1,41.0,0,76.6,250.7,60.1,Routine ICU medications,0,1,0,0,0,1,Death,1,1,6,1.37,False,True,False
+P1475,1,90.0,1,54.1,161.4,76.5,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,7,0.65,False,False,True
+P1476,1,76.0,0,109.0,370.2,80.5,Routine ICU medications,0,0,0,0,1,0,Discharged healthy,0,0,6,0.5,False,False,True
+P1477,1,61.0,1,94.9,202.9,87.1,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,8,0.66,False,False,True
+P1478,1,68.0,1,103.9,122.8,80.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,4,1.22,False,False,True
+P1479,1,49.0,0,64.7,185.0,73.3,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,11,1.31,False,False,True
+P1480,1,28.0,0,103.4,0.0,61.6,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,11,1.35,False,False,True
+P1481,1,52.0,1,108.9,165.8,89.3,Routine ICU medications,1,0,0,0,0,0,Discharged healthy,0,0,9,1.11,False,False,True
+P1482,1,76.0,0,97.1,249.3,98.0,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,5,0.73,False,False,True
+P1483,1,81.0,1,125.5,171.3,71.5,Routine ICU medications,1,0,1,1,0,1,Discharged healthy,0,0,4,1.66,False,False,True
+P1484,1,89.0,0,87.1,169.6,79.1,Routine ICU medications,1,0,0,0,1,0,Death,0,0,3,0.95,False,True,False
+P1485,1,90.0,0,107.6,354.7,86.4,Routine ICU medications,0,0,0,0,0,1,Discharged healthy,1,3,12,0.99,False,False,True
+P1486,1,57.0,1,55.6,216.2,82.4,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,11,0.89,False,False,True
+P1487,1,45.0,0,114.4,137.2,70.5,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,3,1.05,False,False,True
+P1488,1,56.0,1,92.5,343.7,82.9,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,5,0.69,False,False,True
+P1489,1,50.0,0,53.0,117.6,77.5,Routine ICU medications,1,1,0,0,0,0,Discharged healthy,0,0,13,1.15,False,False,True
+P1490,1,76.0,0,63.8,99.3,70.6,Routine ICU medications,0,0,0,0,1,1,Discharged healthy,0,0,8,0.78,False,False,True
+P1491,1,80.0,1,69.1,222.7,73.2,Unknown,1,1,0,0,0,1,Discharged healthy,0,0,6,1.05,False,False,True
+P1492,1,75.0,0,88.9,209.9,81.5,Routine ICU medications,1,1,1,0,0,0,Discharged healthy,0,0,10,0.72,False,False,True
+P1493,1,68.0,1,106.0,317.2,73.6,Routine ICU medications,0,1,0,0,0,0,Discharged healthy,0,0,10,0.5,False,False,True
+P1494,1,38.0,0,45.5,213.5,89.4,Routine ICU medications,1,0,0,1,0,1,Chronic dialysis,0,0,10,1.9,True,False,False
+P1495,1,90.0,0,61.7,268.4,83.7,Routine ICU medications,0,1,0,1,0,1,Chronic dialysis,1,4,7,1.87,True,False,False
+P1496,1,76.0,1,106.8,284.9,86.2,Routine ICU medications,0,0,0,0,0,0,Discharged healthy,0,0,5,1.5,False,False,True
+P1497,1,90.0,0,76.9,261.9,72.2,Routine ICU medications,0,1,0,1,0,0,Discharged healthy,0,0,9,1.77,False,False,True
+P1498,1,45.0,1,58.0,89.1,86.0,Routine ICU medications,0,1,0,0,0,0,Death,0,0,11,0.85,False,True,False
+P1499,1,65.0,0,55.0,200.9,87.9,Vancomycin; Furosemide,1,0,0,0,0,0,Discharged healthy,0,0,13,0.99,False,False,True
+P1500,1,71.0,0,91.6,345.4,74.8,Routine ICU medications,0,0,0,0,0,1,Chronic dialysis,0,0,13,0.67,True,False,False
